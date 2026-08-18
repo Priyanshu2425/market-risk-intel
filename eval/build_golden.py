@@ -22,16 +22,26 @@ SIGNAL_KEYS = ("dimensions", "risks", "materiality", "confidence", "summary")
 
 
 def main() -> int:
+    # The MANIFEST is the set, not the batch files. A batch file is a work order and
+    # keeps its rows forever; the manifest is the current selection, and a document that
+    # became unfit has to actually leave rather than linger because an old batch still
+    # names it. Labels for departed documents are kept on disk — if the extractor
+    # improves and the document becomes fit again, its labelling is not redone.
+    selected = {d["doc_id"]: d for d in json.loads((ROOT / "manifest.json").read_text())}
     paths = {
         d["doc_id"]: d
         for b in sorted((ROOT / "batches").glob("batch*.json"))
         for d in json.loads(b.read_text())
     }
+    departed: list[str] = []
 
     rows, errors = [], []
     for f in sorted((ROOT / "labels").glob("batch*.json")):
         for row in json.loads(f.read_text()):
             doc_id = row["doc_id"]
+            if doc_id in paths and doc_id not in selected:
+                departed.append(doc_id)
+                continue
             if doc_id not in paths:
                 errors.append(f"{f.name}: {doc_id} is not in any batch manifest")
                 continue
@@ -69,7 +79,7 @@ def main() -> int:
 
     seen = Counter(r["doc_id"] for r in rows)
     errors += [f"{d}: labelled {n} times" for d, n in seen.items() if n > 1]
-    missing = set(paths) - set(seen)
+    missing = set(selected) - set(seen)
     errors += [f"{d}: selected but never labelled" for d in sorted(missing)]
 
     if errors:
@@ -78,6 +88,9 @@ def main() -> int:
             print(f"  {e}", file=sys.stderr)
         return 1
 
+    if departed:
+        print(f"{len(departed)} labelled document(s) left the set as unfit; "
+              f"their labels are kept on disk in case the extractor improves\n")
     rows.sort(key=lambda r: r["doc_id"])
     OUT.write_text(json.dumps(rows, indent=2))
 

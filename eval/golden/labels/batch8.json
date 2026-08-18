@@ -1,0 +1,102 @@
+[
+  {
+    "doc_id": "d40e2a887de7bcf3",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.95,
+    "summary": "Federal Reserve release announcing that the minutes of the January 27-28, 2026 FOMC meeting have been published, with boilerplate about publication timing, the Board's website, and media contacts. It contains no economic assessment, no policy decision and no substantive content from the minutes themselves.",
+    "is_negative": true,
+    "notes": "Pure administrative publication notice - it announces that the minutes exist, it is not the minutes. Every dimension is 0.0 because the document makes no macro statement at all, not because I could not read it. Confidence is high precisely because the document is unambiguous and trivial."
+  },
+  {
+    "doc_id": "dc67503b864c3a6e",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.12,
+    "confidence": 0.9,
+    "summary": "RBI auction notice for State Government Securities: twelve states offering an aggregate Rs 20,200 crore face value on August 18, 2026 via E-Kuber, mostly re-issues. The rest is mechanics - bidding windows, non-competitive allotment, settlement, SLR eligibility and contact numbers.",
+    "is_negative": true,
+    "notes": "Routine scheduled state borrowing calendar item, published fortnightly. I considered SOVEREIGN_RISK and deliberately rejected it: a scheduled SGS auction at unremarkable size is the normal functioning of the market, not a stress signal, and the document reports no yield outcome, no devolvement and no cancellation. Coupons on the re-issued stocks (7.31%-7.91%) are historical attributes of the paper, not a rate signal from this document, so the policy and liquidity axes stay at 0.0."
+  },
+  {
+    "doc_id": "de9ecbd293c78767",
+    "dimensions": {"inflation": -0.4, "growth": -0.1, "liquidity": 0.0, "credit": 0.0, "policy": -0.1, "geopolitical": -0.2},
+    "risks": [
+      {"risk_code": "COMMODITY_SHOCK", "severity": "medium", "horizon": "near_term", "confidence": 0.75,
+       "evidence": "Regarding the current energy shock, we have clearly articulated in our MPC resolution of April 2026 that the economy is confronted with a supply shock and it may be prudent to wait and watch the changing circumstances and the evolving growth-inflation outlook."},
+      {"risk_code": "INFLATION_SURPRISE", "severity": "medium", "horizon": "near_term", "confidence": 0.7,
+       "evidence": "We are keeping a close vigil on whether and when the supply shock can become embedded in the general price level that may warrant monetary policy action."},
+      {"risk_code": "POLICY_UNCERTAINTY", "severity": "low", "horizon": "near_term", "confidence": 0.55,
+       "evidence": "Summing up, faced with supply shocks and uncertainty, it is important that policy frameworks focused on price stability are flexible enough to allow central banks to look through transitory shocks while remaining agile and nimble, maintaining a broad policy stance, and avoid making firm commitments on the future path of policy."}
+    ],
+    "materiality": 0.55,
+    "confidence": 0.8,
+    "summary": "RBI Governor Sanjay Malhotra on running monetary policy under uncertainty: robustness over optimality, gradualism, and looking through transitory supply shocks unless second-round effects generalise. He says India faces a current energy shock, that the MPC is watching whether it embeds in the general price level, and that the neutral stance held since June 2025 preserves flexibility.",
+    "is_negative": false,
+    "notes": "Two-thirds of this transcript is conceptual exposition of framework principles; the market-relevant content is paragraphs 14-16 on the current energy shock and the neutral stance. COMMODITY_SHOCK is the one label I am confident in. POLICY_UNCERTAINTY is my weakest: the speech is ABOUT navigating uncertainty rather than announcing an uncertain policy path, and the span I chose is prescriptive advice to central banks generally rather than a statement about RBI's own path - a corrector may reasonably drop it. I deliberately did NOT label RATE_SHOCK from 'We have been transparent and communicated the conditions which will necessitate the tightening of monetary policy' - it is a conditional, and the whole thrust is gradualism and wait-and-watch, so labelling a hike risk would overstate it. Policy axis is -0.1 rather than 0.0: the document is emphatically not silent on stance (neutral since June 2025) and the only directional tilt mentioned is toward tightening, but the magnitude is small because no change was made. Geopolitical -0.2 rests on the Russia-Ukraine reference and 'the global situation is still fluid'."
+  },
+  {
+    "doc_id": "e290aabba3caad80",
+    "dimensions": {"inflation": -0.5, "growth": 0.4, "liquidity": 0.2, "credit": 0.0, "policy": -0.2, "geopolitical": -0.4},
+    "risks": [
+      {"risk_code": "INFLATION_SURPRISE", "severity": "medium", "horizon": "near_term", "confidence": 0.8,
+       "evidence": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy."},
+      {"risk_code": "GEOPOLITICAL_ESCALATION", "severity": "medium", "horizon": "near_term", "confidence": 0.7,
+       "evidence": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East."},
+      {"risk_code": "RATE_SHOCK", "severity": "low", "horizon": "near_term", "confidence": 0.5,
+       "evidence": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."}
+    ],
+    "materiality": 0.85,
+    "confidence": 0.85,
+    "summary": "The FOMC held the federal funds target range at 3-1/2 to 3-3/4 percent on a 9-3 vote and continues maintaining ample reserves. Activity is expanding solidly with strong productivity and investment despite Middle East-related uncertainty, but inflation remains above the 2 percent goal on energy and other supply shocks. Three members preferred a 25bp hike.",
+    "is_negative": false,
+    "notes": "RATE_SHOCK is the label I am least sure of: three dissents for a 25bp hike is a real hawkish tail that markets price, but a quarter-point move is not obviously a 'shock', so I set severity low and confidence 0.5 and a corrector may drop it. I deliberately did NOT add COMMODITY_SHOCK: the energy reference sits inside the same sentence I used for INFLATION_SURPRISE, and splitting one clause across two codes would double-count a single fact. Policy axis is -0.2 rather than 0.0 because the stance is a hold at a restrictive level with an internal tilt toward tightening - the macro stance IS discussed, so 0.0 would be the wrong statement. Liquidity +0.2 from the explicit commitment to ample reserves. Credit 0.0 - the statement says nothing about credit conditions."
+  },
+  {
+    "doc_id": "e6d892751ac73556",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.3, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.4,
+    "confidence": 0.75,
+    "summary": "The Federal Reserve's 2026 stress test found all 32 tested banks stayed above minimum CET1 requirements under a severe global recession scenario, with aggregate capital falling only 1.6 percentage points despite more than $708 billion in hypothetical losses. Results do not change large bank capital requirements, which hold until 2027.",
+    "is_negative": true,
+    "notes": "The hardest call in my batch, and I want it flagged. Every loss figure here - $708 billion total, $200 billion credit card, 39% CRE decline, 10% unemployment - belongs to a HYPOTHETICAL scenario, not to the world. Labelling CREDIT_DETERIORATION or BANKING_SECTOR_STRESS off those numbers would be reading a stress scenario as a forecast, which is exactly the misreading the golden set should penalise; the document's actual finding is resilience. So risks are empty and is_negative is true. But materiality 0.4 is deliberately higher than the other negatives in this set: stress test results and the accompanying capital requirements are genuinely market-relevant for bank capital return, so 'no risk label' and 'nobody cares' are not the same thing here. If the convention is that is_negative must pair with low materiality, this document breaks it and a human should decide which field gives. I also considered REGULATORY_EASING for 'today's results will not impact large bank capital requirements' and rejected it: holding requirements in place is not a loosening, and the decision was previously announced rather than made here. Credit +0.3 reflects the confirmed resilience, not an easing of credit conditions in the economy."
+  },
+  {
+    "doc_id": "e7e0b286e3a62c7f",
+    "dimensions": {"inflation": 0.0, "growth": 0.2, "liquidity": 0.3, "credit": 0.3, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [
+      {"risk_code": "REGULATORY_EASING", "severity": "medium", "horizon": "structural", "confidence": 0.85,
+       "evidence": "We are currently conducting our third Economic Growth and Regulatory Paperwork Reduction Act (EGRPRA) review to eliminate outdated, unnecessary, or overly burdensome rules."}
+    ],
+    "materiality": 0.6,
+    "confidence": 0.8,
+    "summary": "Vice Chair for Supervision Michelle Bowman tells the Senate Banking Committee that the banking system is sound, with strong capital, liquidity buffers, falling non-performing loans and strong profitability. She sets out a broad deregulatory agenda: community bank tailoring, an EGRPRA review, and modifications to stress testing, the supplementary leverage ratio, Basel III and the G-SIB surcharge.",
+    "is_negative": false,
+    "notes": "One label for a long document, on purpose. The testimony is a sustained programme of prudential loosening - EGRPRA, SLR recalibration as a backstop, community bank leverage ratio flexibility, higher statutory thresholds, ending reputational risk in exams - and the closed taxonomy carries all of that in the single code REGULATORY_EASING; emitting it once is the schema's rule (duplicate codes are unstorable) and splitting it would be worse. Per the CONTEXT.md ruling the policy axis is 0.0: this is prudential rulemaking end to end, with no monetary or fiscal stance in it, so pushing the axis positive would double-count the same fact the risk code already carries. One genuine risk in this document has NO code in the closed 18: the migration of lending to non-bank financial institutions 'without facing the same capital, liquidity, and other prudential standards' - that is a shadow-banking/regulatory-arbitrage concern, and CONTAGION_RISK would be a stretch since no transmission channel is described. Same gap for the cybersecurity and operational risks she lists, and for the independent review of the 2023 bank failures. Growth/liquidity/credit are positive because she reports the banking sector's actual condition as strong; she makes no statement about inflation beyond its effect on stale asset thresholds."
+  },
+  {
+    "doc_id": "ef4a57fe6cbbb5e3",
+    "dimensions": {"inflation": -0.1, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.85,
+    "summary": "The Bank of Canada published a report summarising public and stakeholder consultations ahead of the 2026 renewal of its monetary policy framework. Support for flexible inflation targeting and the 2% target was strong, though participants raised cost-of-living and housing affordability concerns and asked for clearer communication of rate decisions.",
+    "is_negative": true,
+    "notes": "A process document about a consultation, not a policy decision or an economic assessment; the three bulleted questions are research framing, not Bank forecasts, so I did not read the 'more adverse supply shocks' bullet as a COMMODITY_SHOCK or INFLATION_SURPRISE claim. Inflation is -0.1 rather than 0.0 because the document is manifestly not silent on inflation - it reports Canadians' concerns about the high cost of living - but the signal is public sentiment rather than an outlook, hence the small magnitude. A corrector who reads 0.0 as 'no inflation OUTLOOK stated' would be defensible. Policy axis is 0.0: a framework renewal consultation carries no change in monetary stance, and support for the existing 2% target is continuity."
+  },
+  {
+    "doc_id": "fbb3da1a4064332d",
+    "dimensions": {"inflation": 0.0, "growth": 0.1, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [
+      {"risk_code": "REGULATORY_EASING", "severity": "low", "horizon": "structural", "confidence": 0.45,
+       "evidence": "One example often cited is the work that informed the reforms to remuneration rules, and in particular removal of the so-called ‘bonus cap’, which was a policy we inherited from the EU."}
+    ],
+    "materiality": 0.25,
+    "confidence": 0.7,
+    "summary": "PRA Deputy Governor David Bailey tells the IFABS conference how research underpins prudential policymaking and the secondary competitiveness and growth objective, illustrated by the FPC's capital benchmark review, buffer usability work, removal of the bonus cap, and the PRA's technology-agnostic approach to AI. He states explicitly it announces no new policy.",
+    "is_negative": false,
+    "notes": "Borderline between a thin positive and a negative, and I want that recorded. The speech opens by disclaiming new policy - 'This is not a presentation of new policy developments' - and is overwhelmingly methodological. I kept a single low-severity REGULATORY_EASING because the removal of the bonus cap is an unambiguous, PRA-attributed relaxation of a prudential constraint, but it is retrospective and already priced, hence confidence 0.45; dropping this label and marking the document a negative is a defensible correction. I considered and rejected using the FPC sentence about 'targeted reforms to the leverage ratio framework and measures to improve buffer usability' as the evidence instead: read on its own that span says 'adjustments', not easing, and evidence should support the label to someone who sees only the span. Policy axis is 0.0 by the CONTEXT.md ruling - this is prudential rulemaking throughout, no monetary or fiscal stance. Growth +0.1 is the pro-growth framing of the SCGO only; the 43%-of-GDP crisis cost is a research estimate about a hypothetical crisis, not a forecast, so it does not push growth negative. The Frontier AI passage is an operational/technology risk with no home in the closed 18 and is left unlabelled."
+  }
+]

@@ -57,6 +57,8 @@ _Avoid_: quote, citation, excerpt, snippet, span (bare **span** is the library's
 
 **Materiality**:
 How market-relevant a document is, in [0, 1]. Distinct from **confidence**, which is how sure the model is about its own reading. A confidently-read trivial press release is high confidence, low materiality.
+
+It is also distinct from carrying **no risk labels**, and the two come apart more often than they look like they should. A golden-set labeller hit the case: the Fed's annual stress-test results quote $708bn of losses, but every number belongs to a *hypothetical* scenario, so nothing in the document asserts a risk — and yet the release moves bank valuations. That document correctly has zero risk labels and materiality 0.40. **An empty risk list means "this document asserts no risk", never "this document does not matter."**
 _Avoid_: importance, relevance, weight
 
 **Novelty**:

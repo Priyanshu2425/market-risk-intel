@@ -30,12 +30,14 @@ import tomllib
 from collections import defaultdict
 from pathlib import Path
 
+from eval.fitness import assess
+
 DOCS = Path("data/documents")
 OUT = Path("eval/golden/manifest.json")
 SEED = 42
 
-TARGET = {"central_bank": 30, "regulator": 20}
-NEGATIVE_TARGET = 10
+TARGET = {"central_bank": 55, "regulator": 45}
+NEGATIVE_TARGET = 12
 
 #: Title fragments that mark a document as administratively routine.
 #:
@@ -62,7 +64,14 @@ def load(categories: dict[str, str]) -> list[dict]:
             continue
         text = md.read_text()
         words = len(text.split())
-        if words < 120:            # below the extractor's own floor
+        fit, why = assess(text)
+        if not fit:
+            # An extraction failure is not a document. Scoring a model on site chrome
+            # measures the crawler. This is the ONLY reason a document is excluded —
+            # difficulty is never a reason, because the documents a labeller finds hard
+            # are the documents the model finds hard, and a set with those stripped out
+            # reports a number that cannot be reproduced against a real corpus.
+            print(f"  excluded (unfit): {(d.get('title') or d['doc_id'])[:52]} — {why[0]}")
             continue
         d["path"] = str(meta.parent)
         d["words"] = words
@@ -79,6 +88,24 @@ def main() -> None:
     docs = load(categories)
     rng = random.Random(SEED)
 
+    # Already-labelled documents are kept, not re-drawn. Re-selecting from scratch throws
+    # away finished labelling for no reason — and worse, it churns the set, so a metric
+    # computed last week is not comparable with one computed today. The set only ever
+    # grows, and a document leaves it only by becoming unfit.
+    already = set()
+    labelled = Path("eval/golden/labels")
+    if labelled.exists():
+        already = {
+            row["doc_id"]
+            for f in labelled.glob("batch*.json")
+            for row in json.loads(f.read_text())
+        }
+    fit_ids = {d["doc_id"] for d in docs}
+    kept = [d for d in docs if d["doc_id"] in already]
+    dropped_unfit = already - fit_ids
+    if dropped_unfit:
+        print(f"  {len(dropped_unfit)} previously-labelled document(s) are now unfit and leave the set")
+
     # Candidates only. The stratum says "we expect no material risk here"; the labeller
     # confirms or overturns it, and the confirmed count is what gets reported.
     negatives = [d for d in docs if d["looks_routine"]]
@@ -87,6 +114,8 @@ def main() -> None:
         d["doc_id"]: dict(d, stratum="negative_candidate")
         for d in negatives[:NEGATIVE_TARGET]
     }
+    for d in kept:
+        chosen.setdefault(d["doc_id"], dict(d, stratum=d["category"]))
 
     # Spread the rest across SOURCES, not just categories: ten documents from one
     # regulator would measure that regulator's house style, not the extractor.
@@ -97,6 +126,9 @@ def main() -> None:
         by_cat[d["category"]][d["source_id"]].append(d)
 
     for category, want in TARGET.items():
+        want -= sum(1 for d in chosen.values() if d.get("stratum") == category)
+        if want <= 0:
+            continue
         buckets = {s: sorted(v, key=lambda x: x["doc_id"]) for s, v in by_cat[category].items()}
         for b in buckets.values():
             rng.shuffle(b)

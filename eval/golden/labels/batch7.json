@@ -1,0 +1,243 @@
+[
+  {
+    "doc_id": "726099a55255edc6",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.8,
+    "summary": "Federal Reserve Board announces one new enforcement action (a PCA Directive against Small Business Bank, Lenexa, Kansas) and the termination of cease-and-desist orders against three BNP Paribas entities and Community Bankshares, Inc. Administrative enforcement listing with no accompanying analysis or figures.",
+    "is_negative": true,
+    "notes": "The closest call in my batch. A PCA (Prompt Corrective Action) Directive is issued to an undercapitalised institution, so there IS a real distress signal buried in this listing. I did not label BANKING_SECTOR_STRESS for two reasons: (a) one small Kansas bank is not sector stress, and stretching the code would be exactly the invention the closed taxonomy exists to stop; (b) the document never states the bank is undercapitalised - it only lists 'PCA Directive dated June 29, 2026' as a line item, and the bank name sits on a separate line, so no single verbatim span carries both the institution and the nature of the action. Merging the two lines is forbidden. A human who wants this labelled should use BANKING_SECTOR_STRESS, severity low, horizon immediate, with the span 'PCA Directive dated June 29, 2026' - I judged that span too thin to justify the label. I also did NOT treat the terminations of the BNP Paribas and Community Bankshares orders as REGULATORY_EASING: that code carries prudential RULEMAKING, and closing out individual enforcement matters is not a rule change."
+  },
+  {
+    "doc_id": "86ff7d7901ed06d5",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.8,
+    "summary": "RBI Deputy Governor Swaminathan J's keynote to the Internal Ombudsman Conference. Argues customer grievance redress is a core function, not a cost centre; stresses Internal Ombudsman independence, resolution over closure, root cause analysis, and Board ownership. Flags that many complaints won by customers at the RBI Ombudsman were never referred internally.",
+    "is_negative": true,
+    "notes": "2,070 words of consumer-protection and conduct exhortation with no macro or prudential risk content. The one genuinely supervisory observation is 'It is observed that a significant proportion of complaints ultimately resolved in favour of customers at the RBI Ombudsman level were not referred to the Internal Ombudsman in the first place. This is a matter of serious concern because it undermines the very purpose of the Internal Ombudsman framework.' I considered REGULATORY_TIGHTENING on the strength of that plus the urging that regulated entities review their processes, and rejected it: a speech is not a rule, no requirement changes here, and consumer-conduct risk is one of the gaps in the closed 18 that earlier labellers correctly left unlabelled. If a human disagrees, the label would be REGULATORY_TIGHTENING, low, structural. Policy axis is 0.0 and not negative: this is conduct supervision, and under the CONTEXT.md ruling prudential/conduct rulemaking never moves the policy axis."
+  },
+  {
+    "doc_id": "8fa364ce493a6b26",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.2,
+      "liquidity": 0.3,
+      "credit": 0.3,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.85,
+        "evidence": "We recently proposed changes to the community bank leverage ratio to provide community banks greater flexibility and optionality in their capital framework while preserving safety and soundness and the capital strength of the banking system."
+      }
+    ],
+    "materiality": 0.6,
+    "confidence": 0.8,
+    "summary": "Vice Chair for Supervision Bowman testifies to House Financial Services. Reports the banking system sound and resilient with strong capital, liquidity and falling non-performing loans, then lays out a broad deregulatory agenda: community bank burden relief, an EGRPRA review, and modifications to stress testing, the supplementary leverage ratio, Basel III and the G-SIB surcharge.",
+    "is_negative": false,
+    "notes": "One label, but it is the spine of the testimony: essentially every regulatory item Bowman lists moves in the easing direction (CBLR flexibility, new mutual-bank capital options, streamlined M&A and de novo chartering, EGRPRA elimination of burdensome rules, eSLR relief, G-SIB surcharge refinement, ending reputational risk in supervision). I chose the CBLR sentence because it is the most concrete proposed rule change; 'We are in the process of conducting our third Economic Growth and Regulatory Paperwork Reduction Act (EGRPRA) review to eliminate outdated, unnecessary, or overly burdensome rules.' is an equally good alternative span. POLICY AXIS IS DELIBERATELY 0.0: this is entirely prudential rulemaking, and Bowman explicitly says she is in the FOMC blackout period and will not discuss monetary policy, so scoring the easing agenda as policy-positive would double-count the same fact already carried by REGULATORY_EASING - the exact error the CONTEXT.md ruling forbids. Two things I deliberately left unlabelled: (a) 'nonbank financial institutions continue to increase their share of the total lending market... without facing the same capital, liquidity, and other prudential standards' - a genuine regulatory-arbitrage/shadow-banking concern that Bowman frames as competition rather than risk, and which CONTAGION_RISK would misdescribe; (b) 'the capital treatment of mortgages and mortgage servicing assets under the U.S. standardized approach has resulted in banks reducing their participation in this important lending activity, potentially curtailing access to mortgage credit' - this is credit SUPPLY narrowing, and CREDIT_DETERIORATION means deteriorating credit quality, so I did not stretch it. Credit and liquidity dimensions are positive on the strength of the Supervision and Regulation Report summary, not negative."
+  },
+  {
+    "doc_id": "913d53252ec9ee97",
+    "dimensions": {
+      "inflation": -0.3,
+      "growth": -0.3,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.2,
+      "geopolitical": -0.6
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The baseline scenario remains subject to high uncertainty, above all because the situation in the Middle East is still fragile."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "For example, raw material prices could turn out to be significantly higher than expected."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "The upward pressure on the Swiss franc could also increase again."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Furthermore, US trade policy continues to be a source of uncertainty."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.5,
+        "evidence": "Unemployment has risen somewhat since the last monetary policy assessment."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.85,
+    "summary": "The SNB leaves its policy rate unchanged at 0% and retains an increased willingness to intervene in FX markets against Swiss franc appreciation. Inflation rose from 0.1% to 0.6% on oil prices but medium-term pressure is unchanged and the forecast stays within price stability. Middle East fragility and US trade policy are the main risks.",
+    "is_negative": false,
+    "notes": "I deliberately did NOT label INFLATION_SURPRISE despite inflation rising sixfold: the SNB says 'As expected, inflation has risen since the last monetary policy assessment, from 0.1% in February to 0.6% in May.' - an explicitly anticipated move inside the price-stability range is the opposite of a surprise. Labelling it would be reading the number instead of the sentence. LABOUR_MARKET_STRESS is my weakest label here and a human may reasonably drop it: 'risen somewhat' is a mild statement, hence severity low and confidence 0.5. Policy axis is +0.2 rather than 0.0 because the SNB's own stance is accommodative and supportive ('it supports economic development', 'the SNB's monetary policy will have a supportive effect'); the document also notes key rates being raised in the euro area, which pulls the other way, so a human might argue for 0.0 or +0.1. Inflation axis is negative (risk-adverse direction) because the near-term forecast was revised up and raw-material upside risk is explicit, even though the medium-term view is unchanged."
+  },
+  {
+    "doc_id": "af987b39b0d986ed",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "A Federal Reserve press release announcing that the minutes of the March 17-18, 2026 FOMC meeting have been released, with the standard note on publication timing and a link to the minutes. It contains no description of economic or financial conditions itself.",
+    "is_negative": true,
+    "notes": "Clean negative and a good one for the set. The underlying FOMC minutes are highly material, but THIS document is only the announcement that they exist - all six axes are genuinely silent, not balanced. A model that scores policy or growth here is labelling the title rather than the text. Materiality 0.1, confidence 0.9: the document is trivially clear, which is precisely the high-confidence / low-materiality case CONTEXT.md flags."
+  },
+  {
+    "doc_id": "bab70b4b1299f2ae",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.75,
+    "summary": "The Federal Reserve Board, with several other federal financial regulatory agencies, finalises a rule establishing data standards for certain information collections. The standards cover legal entity identifiers and other data elements to promote interoperability of regulatory data across agencies, implementing the Financial Data Transparency Act of 2022.",
+    "is_negative": true,
+    "notes": "A judgement call I want flagged. This IS a final rule, so REGULATORY_TIGHTENING is available and the span 'The Federal Reserve Board on Thursday announced a final rule that establishes data standards for certain information collections submitted to financial regulatory agencies.' would verify. I called it negative because the rule is about reporting interoperability and identifier formats, not about any prudential requirement, capital, liquidity or conduct constraint - it changes the format of data already collected. Reading a data-standards rule as regulatory tightening would make the code mean 'any rulemaking', which destroys its trendability. If a human disagrees the label is REGULATORY_TIGHTENING, severity low, horizon structural. Policy axis stays 0.0 under the CONTEXT.md ruling either way."
+  },
+  {
+    "doc_id": "c8e21a9a44d2b797",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.2,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.2,
+    "confidence": 0.8,
+    "summary": "The FDIC and Federal Reserve Board publish feedback letters on 2025 resolution plans from the eight largest domestic banking organizations and 56 foreign banking organizations. The agencies identified no shortcomings or deficiencies, and found the 2023 derivatives-related weaknesses at Bank of America, Goldman Sachs, JPMorgan Chase and Citigroup satisfactorily addressed.",
+    "is_negative": true,
+    "notes": "A negative by result rather than by triviality: the document is about systemically important banks but its finding is a clean bill of health, so there is no risk to label. Note that a careless reader could label BANKING_SECTOR_STRESS off the phrase 'material financial distress or failure' - that phrase is the statutory definition of what a living will must plan for, not a statement that distress is occurring, and using it as evidence would attribute a claim the agencies did not make. Credit axis is +0.2 (mildly reassuring on large-bank resolvability) rather than 0.0; a human could argue 0.0 since resolvability is not strictly a credit statement, but 0.0 would assert the document is silent on bank soundness, which it is not."
+  },
+  {
+    "doc_id": "cad1779c185c770d",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "The extant instructions have since been reviewed and it has been decided to issue comprehensive instructions on conduct related matters in recovery of loan dues and engagement of recovery agencies to all NBFCs, excluding Mortgage Guarantee Companies, Core Investment Companies, NBFC-Account Aggregators, Standalone Primary Dealers, Non-Operating Financial Holding Companies, and NBFCs not having any customer interface, under the Reserve Bank of India (Non-Banking Financial Companies – Responsible Business Conduct) Directions, 2025."
+      }
+    ],
+    "materiality": 0.2,
+    "confidence": 0.65,
+    "summary": "The Reserve Bank of India amends the Housing Finance Companies Directions, 2025, deleting the existing recovery-agent guidelines in the Fair Practices Code chapter and substituting a requirement that HFCs comply with the conduct provisions of the NBFC Responsible Business Conduct Directions, 2025. Effective January 1, 2027.",
+    "is_negative": false,
+    "notes": "Genuinely uncertain, and I would like a human to confirm. Read one way this is REGULATORY_TIGHTENING: 'comprehensive instructions on conduct related matters' replacing narrower recovery-agent guidelines, extended across NBFCs, is a broader conduct constraint on lenders' collection practices. Read the other way it is pure harmonisation - paragraph 170 is simply replaced by a cross-reference to rules that already exist elsewhere, imposing nothing new in substance. Hence severity low and confidence 0.5. Dropping the label entirely is a defensible correction. My evidence span is long because the short alternatives ('These Directions shall come into effect from January 1, 2027.') carry no directional content. Policy axis is 0.0 by the CONTEXT.md ruling: this is prudential/conduct rulemaking and must not push the macro stance axis. Credit is 0.0 too - constraints on recovery agents could in principle impair HFC recoveries, but the document says nothing about credit quality and inferring it would be my speculation, not the RBI's claim."
+  },
+  {
+    "doc_id": "cd22c1d43e70bea1",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": 0.1,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": -0.5
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.65,
+        "evidence": "Inflation is elevated, in part reflecting the recent increase in global energy prices."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "Inflation is elevated, in part reflecting the recent increase in global energy prices."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "Developments in the Middle East are contributing to a high level of uncertainty about the economic outlook."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Job gains have remained low, on average, and the unemployment rate has been little changed in recent months."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting; and Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.85,
+    "summary": "The FOMC holds the federal funds target range at 3-1/2 to 3-3/4 percent. Activity is expanding at a solid pace but job gains are low and inflation is elevated on higher global energy prices, with Middle East developments creating high uncertainty. Four members dissent - one for a cut, three against an easing bias.",
+    "is_negative": false,
+    "notes": "COMMODITY_SHOCK and INFLATION_SURPRISE deliberately share one evidence span: 'Inflation is elevated, in part reflecting the recent increase in global energy prices.' is the ONLY sentence in the statement carrying the energy shock, and it supports both the price-level claim and the commodity cause. The schema permits this (risk codes are unique, spans need not be), but a human may reasonably decide one span cannot justify two labels and drop COMMODITY_SHOCK - that is the label I would sacrifice first. POLICY_UNCERTAINTY is an inference from the dissent pattern rather than an explicit statement: four dissents in two opposite directions is a real signal about the reaction function, but the Committee never says it is uncertain about policy, hence confidence 0.6. INFLATION_SURPRISE is the least-bad code for 'inflation is elevated'; the taxonomy has no plain 'inflation pressure' code, and I flag that the word 'surprise' overstates what the statement actually says - the elevated reading is attributed, not described as unexpected. Growth is +0.1 rather than 0.0 because the document is NOT silent on growth, it is balanced ('expanding at a solid pace' against low job gains and high uncertainty), and 0.0 would wrongly assert silence. Policy is +0.1 for the same reason: rates are on hold, but the dissents reveal an easing bias in the statement, a mild lean toward accommodation. I avoided any span containing the target range because the source writes '3-1/2 to 3-3/4' with non-breaking hyphens."
+  }
+]

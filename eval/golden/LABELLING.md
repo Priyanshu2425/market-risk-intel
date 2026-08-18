@@ -102,3 +102,19 @@ axis untrendable.
 Before this ruling, a relaxed capital requirement read as *supportive* to a macro analyst
 and *risk-increasing* to a financial-stability analyst — so the axis was measuring two
 different things depending on who held the pen.
+
+## A negative is not the same as an unimportant document
+
+`is_negative: true` means **this document asserts no risk**. It does not mean the
+document does not matter, and the two really do come apart:
+
+> The Fed's annual stress-test results quote $708bn of losses and a 39% commercial
+> real-estate decline. Every one of those numbers belongs to a *hypothetical* scenario,
+> so the document asserts no risk — labelling `CREDIT_DETERIORATION` off them would read
+> a stress scenario as a forecast. Yet the release moves bank valuations.
+>
+> Correct labelling: `risks: []`, `is_negative: true`, **materiality 0.40**.
+
+So do not reach for a low materiality just because the risk list came out empty. Score
+materiality on whether a market participant would care, and leave the risk list to say
+what the document actually claims.

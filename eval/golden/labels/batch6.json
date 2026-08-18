@@ -1,0 +1,243 @@
+[
+  {
+    "doc_id": "1ad023b1dde8ef70",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.02,
+    "confidence": 0.95,
+    "summary": "The Bank of Canada Museum announces an exhibition on the 1976 Montreal Olympic coin program, marking the Games' 50th anniversary. A cultural press release about a museum opening, admission times and the National Currency Collection. No economic, monetary or financial content whatsoever.",
+    "is_negative": true,
+    "notes": "Unambiguous negative. The only monetary vocabulary is boilerplate in the notes-to-editors listing the Bank's mandate ('setting monetary policy, promoting a sound financial system'), which is a standing description of the institution, not a statement about conditions. The $108 million raised in 1973-1976 is historical trivia, not a fiscal figure. All six dimensions 0.0 deliberately: the document takes no position on any axis."
+  },
+  {
+    "doc_id": "28640ff4b877a2dd",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.08,
+    "confidence": 0.9,
+    "summary": "A Bank of England Green Notice updating firms on the consultation to discontinue Form BN data collection. After ONS feedback showed the statistics cannot currently be recreated from other returns, the Bank pauses the work; firms must continue submitting Form BN under existing requirements.",
+    "is_negative": true,
+    "notes": "Considered and rejected both REGULATORY_TIGHTENING and REGULATORY_EASING. Nothing changes: a proposal to REMOVE a statistical return is paused, so the status quo reporting obligation simply continues. A paused deregulation is not a tightening, and an unexecuted removal is not an easing. Pure statistical-collection administration with no prudential or market content."
+  },
+  {
+    "doc_id": "3d3461075a5bf584",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.8,
+    "summary": "Governor Barr, at the Fed's Financial Inclusion Conference, explores whether AI will broadly raise living standards or widen income and wealth inequality. He lays out displacement and market-concentration scenarios against productivity and job-creation scenarios, and declines to predict which will occur. No policy signal or data release.",
+    "is_negative": true,
+    "notes": "Genuine judgement call, flagged for the corrector. The speech discusses labour displacement at length, but as an explicitly hypothetical scenario, and it states the opposite of a present condition: 'As of right now, there has been little evidence of economy-wide job displacement from AI.' Following the batch-5 precedent that a topic discussed is not a risk asserted, I did not label LABOUR_MARKET_STRESS. If a corrector disagrees, this span is verbatim and available: 'Yet there is some evidence that AI may have made job entry harder for young workers in some job categories.' Dimensions are all 0.0 because the speech is deliberately two-sided on every axis it touches (growth/productivity especially) and takes no directional view; Barr also notes AI policy is 'not within the remit of the Federal Reserve'. Materiality 0.25 rather than near zero: it is a sitting Governor on a structural macro theme, but it carries no monetary-policy or supervisory signal. Also considered and rejected ASSET_BUBBLE on the 'hyperscalers' passage — that is about market power and concentration, not valuations."
+  },
+  {
+    "doc_id": "57f8a37b788e6733",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.1,
+      "credit": 0.1,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.85,
+        "evidence": "The draft version of the Liquidity Ordinance stipulates that systemically important and medium-sized banks must prepare sufficient collateral for accessing liquidity support from central banks."
+      }
+    ],
+    "materiality": 0.45,
+    "confidence": 0.85,
+    "summary": "The SNB welcomes banking-regulation measures proposed by the Swiss Federal Council on 12 August 2026, including a draft Liquidity Ordinance requiring systemically important and medium-sized banks to pre-position collateral for central bank liquidity, and measures on recovery planning, resolvability and FINMA early intervention. Framed as key to fixing 'too big to fail'.",
+    "is_negative": false,
+    "notes": "policy axis deliberately 0.0: this is prudential rulemaking, carried by REGULATORY_TIGHTENING, and per the CONTEXT.md ruling it must not also push the macro-stance axis. The small positive liquidity and credit scores reflect the document's own assertion that the measures strengthen system resilience and that the Extended Liquidity Facility arrives in 2027 — a corrector who reads the ruling's anti-double-counting principle as extending beyond the policy axis should zero them. Considered and rejected BANKING_SECTOR_STRESS: 'the crisis at Credit Suisse' is referenced only retrospectively as the motivation for the rules, not as current stress."
+  },
+  {
+    "doc_id": "68c5492586563e6a",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.2,
+    "confidence": 0.8,
+    "summary": "RBI's routine daily money market operations table for 15 August 2026. Overnight and term segment volumes are nil, MSF and SDF operations are reported at 5.50% and 5.00%, net liquidity is an absorption of Rs 3,95,939.58 crore including outstanding operations, and net durable liquidity was a surplus of Rs 6,79,145 crore.",
+    "is_negative": true,
+    "notes": "Important trap flagged for the corrector: every overnight and term market volume in the table reads 0.00 because 15 August 2026 was a Saturday and India's Independence Day, so markets were closed. That is a holiday, NOT a market freeze, and it must not be read as LIQUIDITY_STRESS. The substance runs the other way — a large net absorption and a durable liquidity surplus — so liquidity is scored +0.2 rather than 0.0. A corrector who holds that a pure data table 'says nothing' on any axis could reasonably zero it. No risk label: routine daily statistical publication with no assertion in it."
+  },
+  {
+    "doc_id": "692332b2c4fd8fe3",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": -0.3,
+      "liquidity": -0.3,
+      "credit": -0.4,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "high",
+        "horizon": "structural",
+        "confidence": 0.95,
+        "evidence": "Over the past year, the Federal Reserve has issued a number of regulatory proposals and made other changes that together considerably weaken bank regulation and supervision."
+      },
+      {
+        "risk_code": "BANKING_SECTOR_STRESS",
+        "severity": "high",
+        "horizon": "structural",
+        "confidence": 0.8,
+        "evidence": "Weaker capital rules, weaker liquidity requirements, and weaker supervision expose all of us to increased risks of bank stress, failures, or crises that can harm the economy."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "If nonbanks come under stress and must fire sale their assets, this could harm bank portfolios as well."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.9,
+    "summary": "Fed Governor Barr warns that recent Federal Reserve and interagency changes amount to the most significant bank deregulation since the Global Financial Crisis. He cites a 6 percent aggregate cut in GSIB capital, roughly $60 billion, weakened supervisory ratings, expected liquidity-rule relaxation, and $2.6 trillion of bank credit commitments to nonbanks.",
+    "is_negative": false,
+    "notes": "policy axis deliberately 0.0. The whole speech is prudential rulemaking, carried by REGULATORY_EASING; per the CONTEXT.md ruling it must not also move the macro monetary/fiscal stance axis, and this is exactly the 'relaxed capital requirement' case the ruling was written for. Note the sign trap: the risk-adverse direction here is deregulation, so a model that scores policy positive because rules are being loosened has made the error the ruling forbids. Two labels considered and omitted because the condition is asserted only as conditional on a rule change that has not happened yet — the verbatim spans are available if a corrector wants them: LIQUIDITY_STRESS ('I fear that such a reduction would make bank runs more likely or more severe, which could burden deposit insurance funds and potentially threaten financial stability.') and ASSET_BUBBLE (\"We're now in a risk-on environment with a booming stock market, robust bank profits, and a deregulatory mindset.\" — Barr describes a boom and a 'sugar high' but never asserts that asset prices are detached from fundamentals). BANKING_SECTOR_STRESS is prospective rather than current, but Barr asserts it in his own voice as a building vulnerability, which is why it is kept. growth is negative on his net long-run claim even though he concedes a near-term boost."
+  },
+  {
+    "doc_id": "6a7f206b1413d1ee",
+    "dimensions": {
+      "inflation": -0.4,
+      "growth": -0.5,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": -0.6
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "immediate",
+        "confidence": 0.9,
+        "evidence": "The conflict in the Middle East is now in its fourth month."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "With global oil prices still elevated—roughly $10 a barrel above our April MPR assumptions—total inflation is expected to hover around 3% in the near term before easing gradually towards 2%."
+      },
+      {
+        "risk_code": "SUPPLY_CHAIN_DISRUPTION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "The resulting increases in energy prices and disruptions in global supply chains are weighing on global economic growth and pushing up inflation."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "At the same time, the US administration continues to propose new tariffs and trade policy uncertainty remains elevated."
+      },
+      {
+        "risk_code": "DEMAND_CONTRACTION",
+        "severity": "medium",
+        "horizon": "immediate",
+        "confidence": 0.8,
+        "evidence": "In Canada, GDP edged down by 0.1% in the first quarter, weaker than expected at the time of the April MPR."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "The Canadian dollar has weakened against the US dollar and other currencies."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "Employment was up in May, but looking through monthly volatility, employment in Canada is little changed since the start of the year."
+      }
+    ],
+    "materiality": 0.9,
+    "confidence": 0.9,
+    "summary": "The Bank of Canada held the overnight rate at 2.25%. It cites a fourth-month Middle East conflict lifting energy prices and disrupting supply chains, elevated US trade policy uncertainty, Q1 GDP down 0.1%, an economy in excess supply, a weaker Canadian dollar, and CPI inflation at 2.8% expected near 3%.",
+    "is_negative": false,
+    "notes": "The most material document in this batch and the most heavily labelled; a corrector should sanity-check whether seven labels is the right density. Two calls to flag. (1) INFLATION_SURPRISE omitted deliberately even though the inflation axis is clearly negative: the document says 'As expected, CPI inflation rose in April, reaching 2.8%' and reports core inflation down to around 2%, so it explicitly frames inflation as anticipated, not as a surprise. The taxonomy has no plain 'inflation pressure' code and I would rather leave the gap than stretch this one; the span 'Governing Council is continuing to look through the war's near-term impact on headline inflation, but will not let higher energy prices become persistent inflation.' is verbatim if a corrector wants the label. (2) LABOUR_MARKET_STRESS is the weakest label I kept — the document reports stagnant employment and 6.6% unemployment as fact but does not call it deterioration; hence severity low and confidence 0.6. policy is -0.1, not 0.0: the Bank is squarely on this axis (a hold at 2.25% with an explicit hawkish guardrail against energy pass-through), so 0.0 would wrongly say the document is silent. liquidity is +0.2 on 'Canadian financial conditions have loosened since the April *Monetary Policy Report*.' (the asterisks are the markdown italics in the source, so the verbatim span includes them) credit is 0.0 — the document genuinely says nothing about credit conditions."
+  },
+  {
+    "doc_id": "71092ac341e853e9",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.9,
+    "summary": "The Federal Reserve released initial findings from its 2025 triennial payments study. Noncash payments rose to 236.6 billion in 2024, cards accounted for over three quarters of payments by number, ACH reached almost three quarters of value, and checks and ATM cash withdrawals continued to decline. Descriptive statistics only.",
+    "is_negative": true,
+    "notes": "A backward-looking statistical release about payment instrument mix. Considered and rejected CREDIT_DETERIORATION on 'credit card payments grew faster than debit card payments for the first time in almost a decade' — a shift in payment mix is not an assertion of deteriorating credit quality, and the release draws no such inference. All six dimensions 0.0: the document reports how people pay, not the state of any macro axis."
+  },
+  {
+    "doc_id": "72204b08d128e2a1",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": -0.1,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.85,
+        "evidence": "The extant instructions have since been reviewed and it has been decided to issue comprehensive instructions on conduct related matters in recovery of loan dues and engagement of recovery agencies to all NBFCs, excluding Mortgage Guarantee Companies, Core Investment Companies, NBFC-Account Aggregators, Standalone Primary Dealers, Non-Operating Financial Holding Companies, and NBFCs not having any customer interface."
+      }
+    ],
+    "materiality": 0.4,
+    "confidence": 0.85,
+    "summary": "Binding RBI amendment directions, effective 1 January 2027, imposing comprehensive conduct requirements on NBFC loan recovery: recovery-agency due diligence, IIBF certification of agents, a code of conduct, call recording, contact only between 08:00 and 19:00, a defined list of harsh practices, and strict limits on remotely disabling a borrower's financed mobile device.",
+    "is_negative": false,
+    "notes": "policy axis deliberately 0.0: this is conduct/prudential rulemaking, carried by REGULATORY_TIGHTENING, and per the CONTEXT.md ruling it must not also move the macro monetary/fiscal stance axis. credit is -0.1 as a genuinely marginal call — the directions constrain how NBFCs may recover dues (notice periods, device-locking limits, borrower compensation at Rs 250 per hour), which mildly raises recovery friction for the sector, but the document says nothing about credit conditions themselves; a corrector may prefer 0.0. Materiality 0.4 because this binds the whole Indian NBFC and microfinance sector with a hard compliance date, not because it changes the macro picture. Note there is no taxonomy code for the conduct/operational and borrower-data-privacy substance of paragraphs 100U and 100Z (misuse of personal data, harassment) — that is a real gap and it is left unlabelled rather than forced into a code."
+  }
+]

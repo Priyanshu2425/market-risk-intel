@@ -1,0 +1,66 @@
+[
+  {
+    "doc_id": "d40e2a887de7bcf3",
+    "path": "data/documents/2026/08/18/d40e2a887de7bcf3",
+    "stratum": "central_bank",
+    "source_id": "fed-press-monetary",
+    "title": "Minutes of the Federal Open Market Committee, January 27\u201328, 2026",
+    "words": 124
+  },
+  {
+    "doc_id": "dc67503b864c3a6e",
+    "path": "data/documents/2026/08/14/dc67503b864c3a6e",
+    "stratum": "central_bank",
+    "source_id": "rbi-press-releases",
+    "title": "Press Releases | Official Website of Reserve Bank of India",
+    "words": 955
+  },
+  {
+    "doc_id": "de9ecbd293c78767",
+    "path": "data/documents/2026/08/18/de9ecbd293c78767",
+    "stratum": "central_bank",
+    "source_id": "rbi-speeches",
+    "title": "Transcript of the intervention by Shri Sanjay Malhotra, Governor, Reserve Bank of India during a panel discussion titled \u201cMonetary Policy in a Time of Heightened Uncertainty\u201d jointly organized by the Swiss National Bank (SNB) and the International Monetary Fund (IMF) on May 12, 2026, as part of the 12th High-Level Conference on the International Monetary System -",
+    "words": 948
+  },
+  {
+    "doc_id": "e290aabba3caad80",
+    "path": "data/documents/2026/08/18/e290aabba3caad80",
+    "stratum": "central_bank",
+    "source_id": "fed-press-all",
+    "title": "Federal Reserve issues FOMC statement",
+    "words": 192
+  },
+  {
+    "doc_id": "e6d892751ac73556",
+    "path": "data/documents/2026/08/18/e6d892751ac73556",
+    "stratum": "central_bank",
+    "source_id": "fed-press-bcreg",
+    "title": "Federal Reserve Board's annual bank stress test confirms that large banks are well positioned to weather a severe recession and able to continue to lend to households and businesses",
+    "words": 407
+  },
+  {
+    "doc_id": "e7e0b286e3a62c7f",
+    "path": "data/documents/2026/08/18/e7e0b286e3a62c7f",
+    "stratum": "central_bank",
+    "source_id": "fed-testimony",
+    "title": "Bowman, Supervision and Regulation",
+    "words": 2155
+  },
+  {
+    "doc_id": "ef4a57fe6cbbb5e3",
+    "path": "data/documents/2026/08/14/ef4a57fe6cbbb5e3",
+    "stratum": "central_bank",
+    "source_id": "boc-press",
+    "title": "Bank of Canada publishes report on  monetary policy framework consultations",
+    "words": 333
+  },
+  {
+    "doc_id": "fbb3da1a4064332d",
+    "path": "data/documents/2026/08/18/fbb3da1a4064332d",
+    "stratum": "central_bank",
+    "source_id": "boe-speeches",
+    "title": "The role of research in Prudential Regulation \u2212 speech by David Bailey",
+    "words": 2877
+  }
+]

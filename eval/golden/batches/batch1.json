@@ -1,0 +1,90 @@
+[
+  {
+    "doc_id": "03dc4546486dd1ae",
+    "path": "data/documents/2026/08/18/03dc4546486dd1ae",
+    "stratum": "central_bank",
+    "source_id": "boe-speeches",
+    "title": "Growth and regulation - speech by Andrew Bailey",
+    "words": 4136
+  },
+  {
+    "doc_id": "062f53b0be020a59",
+    "path": "data/documents/2026/08/18/062f53b0be020a59",
+    "stratum": "central_bank",
+    "source_id": "snb-monetary-policy",
+    "title": "2026-03-25 - Quarterly Bulletin 1/2026",
+    "words": 624
+  },
+  {
+    "doc_id": "11c8ecfd3f82c493",
+    "path": "data/documents/2026/08/18/11c8ecfd3f82c493",
+    "stratum": "central_bank",
+    "source_id": "fed-speeches",
+    "title": "Cook, Economic Outlook",
+    "words": 1884
+  },
+  {
+    "doc_id": "2c8dd1936a1fc53f",
+    "path": "data/documents/2026/08/18/2c8dd1936a1fc53f",
+    "stratum": "central_bank",
+    "source_id": "rbi-notifications",
+    "title": "Formation of new districts in the Union Territory of Ladakh \u2013 Assignment of Lead Bank Responsibility",
+    "words": 251
+  },
+  {
+    "doc_id": "39865c9d91fe4bd8",
+    "path": "data/documents/2026/08/18/39865c9d91fe4bd8",
+    "stratum": "central_bank",
+    "source_id": "snb-press-releases",
+    "title": "2026-07-31 - Interim results of the Swiss National Bank as at 30 June 2026",
+    "words": 315
+  },
+  {
+    "doc_id": "3c66eae09b982300",
+    "path": "data/documents/2026/08/14/3c66eae09b982300",
+    "stratum": "central_bank",
+    "source_id": "boc-press",
+    "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications - Bank of Canada",
+    "words": 236
+  },
+  {
+    "doc_id": "4ca8f575f8717aa6",
+    "path": "data/documents/2026/08/18/4ca8f575f8717aa6",
+    "stratum": "central_bank",
+    "source_id": "boc-press",
+    "title": "Bank of Canada maintains policy rate at 2\u00bc%",
+    "words": 733
+  },
+  {
+    "doc_id": "5405c6a3d0f02dee",
+    "path": "data/documents/2026/08/18/5405c6a3d0f02dee",
+    "stratum": "central_bank",
+    "source_id": "fed-testimony",
+    "title": "Warsh, Semiannual Monetary Policy Report to the Congress",
+    "words": 1339
+  },
+  {
+    "doc_id": "5e723e9dbb3c36fc",
+    "path": "data/documents/2026/08/14/5e723e9dbb3c36fc",
+    "stratum": "central_bank",
+    "source_id": "rbi-press-releases",
+    "title": "Press Releases | Official Website of Reserve Bank of India",
+    "words": 178
+  },
+  {
+    "doc_id": "61a7bae109af084a",
+    "path": "data/documents/2026/08/18/61a7bae109af084a",
+    "stratum": "central_bank",
+    "source_id": "fed-press-monetary",
+    "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+    "words": 521
+  },
+  {
+    "doc_id": "63b5aa2e9c28bbbf",
+    "path": "data/documents/2026/08/18/63b5aa2e9c28bbbf",
+    "stratum": "central_bank",
+    "source_id": "snb-press-releases",
+    "title": "2026-08-17 - New Director at Study Center Gerzensee",
+    "words": 240
+  }
+]

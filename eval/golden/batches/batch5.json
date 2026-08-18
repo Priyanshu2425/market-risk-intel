@@ -1,0 +1,66 @@
+[
+  {
+    "doc_id": "b72c1ee4a05de89b",
+    "path": "data/documents/2026/08/18/b72c1ee4a05de89b",
+    "stratum": "regulator",
+    "source_id": "fca-news",
+    "title": "CEO banned for false and misleading statements made in attempt to buy bank and football club",
+    "words": 554
+  },
+  {
+    "doc_id": "c836af17feaba1b4",
+    "path": "data/documents/2026/08/18/c836af17feaba1b4",
+    "stratum": "regulator",
+    "source_id": "fsb-news",
+    "title": "FSB Regional Consultative Group for Sub-Saharan Africa meets in Mauritius",
+    "words": 126
+  },
+  {
+    "doc_id": "caf060dda050a7ab",
+    "path": "data/documents/2026/08/18/caf060dda050a7ab",
+    "stratum": "regulator",
+    "source_id": "finra-latest",
+    "title": "FINRA Rule 2111 (Suitability) FAQ",
+    "words": 15437
+  },
+  {
+    "doc_id": "d393dac4bc894fd7",
+    "path": "data/documents/2026/08/18/d393dac4bc894fd7",
+    "stratum": "regulator",
+    "source_id": "finra-latest",
+    "title": "Supplemental Statement of Income (SSOI) Frequently Asked Questions",
+    "words": 3354
+  },
+  {
+    "doc_id": "d613f12f39c4c394",
+    "path": "data/documents/2026/08/18/d613f12f39c4c394",
+    "stratum": "regulator",
+    "source_id": "treasury-latest",
+    "title": "Vermont \u2013 Capital Program Summary",
+    "words": 371
+  },
+  {
+    "doc_id": "e109358696e80fdb",
+    "path": "data/documents/2026/08/18/e109358696e80fdb",
+    "stratum": "regulator",
+    "source_id": "boe-pra-publications",
+    "title": "PRA Regulatory Digest \u2013 July 2026",
+    "words": 1001
+  },
+  {
+    "doc_id": "ef790d13880c21e9",
+    "path": "data/documents/2026/08/18/ef790d13880c21e9",
+    "stratum": "regulator",
+    "source_id": "fca-news",
+    "title": "T+1 Settlement: are firms ready for 2027?",
+    "words": 1495
+  },
+  {
+    "doc_id": "feed6a6cbc4d4c7b",
+    "path": "data/documents/2026/08/18/feed6a6cbc4d4c7b",
+    "stratum": "regulator",
+    "source_id": "esma-news",
+    "title": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector",
+    "words": 218
+  }
+]

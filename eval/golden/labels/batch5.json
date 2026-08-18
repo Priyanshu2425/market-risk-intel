@@ -1,0 +1,162 @@
+[
+  {
+    "doc_id": "b72c1ee4a05de89b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.85,
+    "summary": "The FCA fined and banned two former senior managers of Blue Horizon Asset Management for falsifying documents and making misleading statements during attempted acquisitions of a UK bank and a football club. A firm-specific individual conduct enforcement action with no macro or sector-wide implication.",
+    "is_negative": true,
+    "notes": "Considered and rejected REGULATORY_TIGHTENING: this is enforcement of existing conduct rules against two individuals, not a change in regulatory stance, and none of the 18 codes covers individual fraud/conduct. Genuinely newsworthy but not market-material, so is_negative=true with a small negative policy tilt (an active enforcement posture). If a human corrector prefers to treat individual enforcement as REGULATORY_TIGHTENING, the span 'The FCA found that Mr Taylor and Ms Toni acted dishonestly over an extended period.' is verbatim and available."
+  },
+  {
+    "doc_id": "c836af17feaba1b4",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.08,
+    "confidence": 0.9,
+    "summary": "A meeting readout: the FSB Regional Consultative Group for Sub-Saharan Africa met in Mauritius in July 2026 and listed the topics it discussed, including regional vulnerabilities, cross-border payments, stablecoins and extreme weather. No findings, positions or assertions of risk are reported.",
+    "is_negative": true,
+    "notes": "The bulleted agenda items name risk topics ('global and regional financial vulnerabilities', 'vulnerabilities from extreme weather events') but the document only says they were discussed. An agenda item is not an assertion that the risk is present or worsening, so no risk label. All six dimensions 0.0 deliberately: the document takes no position on any axis."
+  },
+  {
+    "doc_id": "caf060dda050a7ab",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "An evergreen FINRA compliance reference consolidating the Regulatory Notice 11-25, 12-25 and 12-55 questions and answers on Rule 2111 (Suitability), organised by topic. Interpretive guidance on existing obligations with no new requirement, effective date or change of stance.",
+    "is_negative": true,
+    "notes": "Long (15k words) but uniformly administrative. Checked for a new rule, amendment or effective date; the only 'new rule' references are to Rule 2111 as it stood in 2012 relative to its NASD predecessor, i.e. historical. No REGULATORY_TIGHTENING: a consolidation of decade-old guidance changes nothing. The document discusses investment risk generically (speculative securities, margin, reverse convertibles) but only as illustrations of a suitability standard, never as a market condition."
+  },
+  {
+    "doc_id": "d393dac4bc894fd7",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.9,
+    "summary": "FINRA guidance on which line of the Supplemental Statement of Income broker-dealers should use for particular revenue and expense items, cross-referenced to FOCUS Report lines. Pure regulatory form-completion mechanics with no market content of any kind.",
+    "is_negative": true,
+    "notes": "The clearest negative in the batch. Mentions swaps, REITs, unregistered offerings and clearing fees, but only as reporting categories on a form; nothing is asserted about any of them. All six dimensions 0.0."
+  },
+  {
+    "doc_id": "d613f12f39c4c394",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.1,
+      "liquidity": 0.0,
+      "credit": 0.1,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.08,
+    "confidence": 0.8,
+    "summary": "A US Treasury SSBCI programme summary describing Vermont's three small business financing programmes - a $29.0M loan participation programme and $28.9M of equity/venture capital programmes totalling $57.9M - together with their administrators, size caps and eligible uses. Descriptive, not evaluative.",
+    "is_negative": true,
+    "notes": "Descriptive programme documentation, no risk asserted. Credit and growth set to a small POSITIVE 0.1 rather than 0.0 because the document is not silent on those axes - it describes credit and equity support being supplied - but $57.9M in one state is negligible in scale, so the tilt is near zero. A corrector who reads 0.0 as the safer reading on both axes would not be wrong; flagging it as the one judgement call here."
+  },
+  {
+    "doc_id": "e109358696e80fdb",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.6,
+        "evidence": "With the goal of creating an internationally competitive UK market for captives, the PRA and the Financial Conduct Authority (FCA) (the regulators) have developed proposals for a tailored UK captive insurance regime."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.6,
+    "summary": "The PRA's monthly digest of July 2026 publications: policy statements on the Overseas Prudential Requirements Regime, fees and levies and Solvency UK reporting, plus consultations on ring-fencing continuity of provision, a tailored captive insurance regime and friendly society transfers.",
+    "is_negative": false,
+    "notes": "Mostly administrative roundup prose. One concrete easing survives: the proposed captive insurance regime, which the digest says includes 'proportionately lower capital and reporting requirements'. The chosen span names the regulators and the regime; the shorter bullet quoting the lower capital requirements would carry the easing more directly but reads as an unattributed fragment, so I took the attributed sentence. TWO OPEN DOUBTS. (1) A second candidate for the same code is the 7 July line 'The PRA is clarifying that it could release other systemically important institution (O-SII) buffers in the event of systemic stress.' - arguably the more macro-relevant easing, but it is a contingent clarification about a hypothetical stress rather than an actual loosening; the schema allows each code only once so I could not label both. (2) The sign convention for the policy axis under easing is genuinely underspecified: I read easing as a benign policy environment (+0.2), but a financial-stability reading would call lower capital requirements risk-adverse and score it negative. Please confirm the house convention."
+  },
+  {
+    "doc_id": "ef790d13880c21e9",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.1,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "As we move closer to October 2027, we will take an increasingly intrusive approach to our supervision."
+      }
+    ],
+    "materiality": 0.4,
+    "confidence": 0.7,
+    "summary": "An FCA blog on readiness for the UK's move to T+1 settlement on 11 October 2027. Most participants meet expectations, but some are considerably behind, buy-side readiness is a concern, and two-thirds of firms doubt their service providers are ready. The FCA will supervise more intrusively.",
+    "is_negative": false,
+    "notes": "The most substantive document in the batch, and the one where the closed taxonomy bites hardest. The genuinely material content is operational and settlement-infrastructure readiness - firms unlikely to be ready, settlement failure rates, third-party provider dependency - and NONE of the 18 codes covers operational or settlement risk. SUPPLY_CHAIN_DISRUPTION was considered and rejected: it is a real-economy code and 'settlement chain' is a different thing. POLICY_UNCERTAINTY was considered and rejected: the deadline and requirements are fixed and clearly stated; the uncertainty is about firm readiness, not policy. LIQUIDITY_STRESS was considered and rejected: the only funding comment in the document points the other way ('There was also a reduction in amounts required for clearing purposes.'). So only the explicit supervisory intensification is labelled, which under-represents the document - a human corrector should know that the omission is a taxonomy limit, not an oversight. growth +0.1 reflects the FCA's own framing of T+1 as efficiency-enhancing; policy -0.2 reflects tightening supervision."
+  },
+  {
+    "doc_id": "feed6a6cbc4d4c7b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.55,
+        "evidence": "The statement underlines that financial entities should have robust governance and risk management frameworks in place to support the effective management and mitigation of cyber risks associated with frontier AI models."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.6,
+    "summary": "The EBA, EIOPA and ESMA published a joint statement calling for a cross-sectoral, risk-based and consistent supervisory approach to ICT risks from frontier AI models, setting governance and risk-management expectations for financial entities and updating on DORA oversight of critical ICT third-party providers.",
+    "is_negative": false,
+    "notes": "Two doubts. (1) The substance of the document is cyber and ICT third-party risk from frontier AI, which has no code in the closed 18 - so the only labellable content is the supervisory expectation-setting itself. (2) REGULATORY_TIGHTENING at only 0.55 confidence because this is a statement, i.e. soft supervisory expectation, not a binding rule change; the tightening reading rests on the expectations plus the reference to 'ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)'. A corrector who holds that a non-binding statement is not tightening should drop this label, in which case the document becomes a negative."
+  }
+]

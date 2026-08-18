@@ -1,0 +1,90 @@
+[
+  {
+    "doc_id": "6a6b911f81d57aa0",
+    "path": "data/documents/2026/08/18/6a6b911f81d57aa0",
+    "stratum": "central_bank",
+    "source_id": "fed-speeches",
+    "title": "Jefferson, Navigating Economic Shocks: A Monetary Policymaker\u2019s Perspective",
+    "words": 2703
+  },
+  {
+    "doc_id": "72657df4b28fca04",
+    "path": "data/documents/2026/08/18/72657df4b28fca04",
+    "stratum": "central_bank",
+    "source_id": "snb-monetary-policy",
+    "title": "2026-06-24 - Quarterly Bulletin 2/2026",
+    "words": 650
+  },
+  {
+    "doc_id": "7f2eb6aca5f7486b",
+    "path": "data/documents/2026/08/18/7f2eb6aca5f7486b",
+    "stratum": "central_bank",
+    "source_id": "boe-publications",
+    "title": "Bank of England Weekly Report 5 August 2026",
+    "words": 163
+  },
+  {
+    "doc_id": "85eb2ff365b608d1",
+    "path": "data/documents/2026/08/18/85eb2ff365b608d1",
+    "stratum": "central_bank",
+    "source_id": "fed-press-bcreg",
+    "title": "Federal Reserve Board requests comment on a proposal to amend its requirements for banks to maintain anti-money laundering programs",
+    "words": 170
+  },
+  {
+    "doc_id": "89fe5778ed6ba187",
+    "path": "data/documents/2026/08/14/89fe5778ed6ba187",
+    "stratum": "central_bank",
+    "source_id": "boc-press",
+    "title": "Bank of Canada maintains the policy rate at 2\u00bc% - Bank of Canada",
+    "words": 726
+  },
+  {
+    "doc_id": "923f3fb6e1bcc06f",
+    "path": "data/documents/2026/08/18/923f3fb6e1bcc06f",
+    "stratum": "central_bank",
+    "source_id": "rbi-speeches",
+    "title": "Edited Transcript of the Reserve Bank of India\u2019s Post-Monetary Policy  Press Conference: August 5, 2026 (Wednesday) -",
+    "words": 8557
+  },
+  {
+    "doc_id": "94826fcab8a05618",
+    "path": "data/documents/2026/08/18/94826fcab8a05618",
+    "stratum": "central_bank",
+    "source_id": "fed-press-monetary",
+    "title": "Federal Reserve issues FOMC statement",
+    "words": 156
+  },
+  {
+    "doc_id": "9a5d1fac570f48ff",
+    "path": "data/documents/2026/08/18/9a5d1fac570f48ff",
+    "stratum": "central_bank",
+    "source_id": "rbi-notifications",
+    "title": "Reserve Bank of India (Priority Sector Lending \u2013 Targets and Classification) Second Amendment Directions, 2026",
+    "words": 636
+  },
+  {
+    "doc_id": "b01d2e24e19e7c21",
+    "path": "data/documents/2026/08/18/b01d2e24e19e7c21",
+    "stratum": "central_bank",
+    "source_id": "boe-news",
+    "title": "Artificial Intelligence Consortium minutes \u2013 June 2026",
+    "words": 2093
+  },
+  {
+    "doc_id": "c423ea6546ebf59b",
+    "path": "data/documents/2026/08/18/c423ea6546ebf59b",
+    "stratum": "central_bank",
+    "source_id": "boe-speeches",
+    "title": "It\u2019s all about the role of money - speech by Nathana\u00ebl Benjamin",
+    "words": 5943
+  },
+  {
+    "doc_id": "c4cc15e96080ff01",
+    "path": "data/documents/2026/08/18/c4cc15e96080ff01",
+    "stratum": "central_bank",
+    "source_id": "boe-news",
+    "title": "Results of the Semi-Annual FX Turnover Surveys in April 2026",
+    "words": 221
+  }
+]

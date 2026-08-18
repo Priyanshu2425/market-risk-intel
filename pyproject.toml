@@ -1,0 +1,40 @@
+[project]
+name = "market-risk-intel"
+version = "0.1.0"
+description = "Evidence-verified risk signals from unstructured financial web content"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    # Evidence verification, extracted from this repo into its own MIT package. We are its
+    # first customer. Not on PyPI yet, so it resolves from the sibling checkout via
+    # [tool.uv.sources] below; on publish, delete that entry and this becomes an ordinary
+    # version pin (">=0.1,<0.2") with nothing else to change.
+    "citation-firewall>=0.1,<0.2",
+    "httpx>=0.27",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "trafilatura>=1.12",
+    "feedparser>=6.0",
+    "psycopg[binary]>=3.2",
+    "polars>=1.0",
+    "typer>=0.12",
+    "python-json-logger>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.7"]
+
+[tool.uv]
+package = false
+
+# Path dependency, not a published one. Remove this table when citation-firewall ships to
+# PyPI; the version pin in [project.dependencies] is already the real constraint.
+[tool.uv.sources]
+citation-firewall = { path = "../citation-firewall", editable = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

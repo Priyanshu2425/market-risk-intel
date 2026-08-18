@@ -1,0 +1,1569 @@
+[
+  {
+    "doc_id": "002e699ad5693ecd",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.9,
+    "summary": "The Financial Stability Board announced that Ayman M. Al-Sayari, Governor of the Saudi Central Bank, has been appointed its Regional Engagement Chair for a two-year term starting 10 August 2026, advising the FSB Chair and Plenary on use of the Regional Consultative Groups. A personnel announcement with biographical background.",
+    "is_negative": true,
+    "notes": "Nominated as a negative candidate by title and confirmed as one on reading. Crypto-assets, stablecoins and cross-border payments appear only as a description of the FSB's existing workstreams, not as a claim about any hazard.",
+    "source_id": "fsb-news",
+    "title": "Ayman M. Al-Sayari appointed FSB\u2019s Regional Engagement Chair",
+    "stratum": "negative_candidate",
+    "path": "data/documents/2026/08/18/002e699ad5693ecd"
+  },
+  {
+    "doc_id": "03dc4546486dd1ae",
+    "dimensions": {
+      "inflation": -0.4,
+      "growth": -0.3,
+      "liquidity": 0.0,
+      "credit": 0.2,
+      "policy": 0.2,
+      "geopolitical": -0.4
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "Inflation hasn\u2019t returned to target, though the evidence we have seen over recent months has tended to reinforce my view that it would otherwise have done so."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "Shortly afterwards, the Middle East conflict broke out."
+      },
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "We are very much open to simplifying and adjusting regulations where needed."
+      }
+    ],
+    "materiality": 0.55,
+    "confidence": 0.75,
+    "summary": "Bank of England Governor Andrew Bailey says inflation has not returned to target and will take longer, with the economy in a soft setting after the Middle East conflict. He argues well-designed regulation supports growth, defends bank capital calibration, describes payments modernisation, and warns frontier AI poses a major threat to system security and financial stability.",
+    "is_negative": false,
+    "notes": "Mostly a structural/regulatory speech; the risk content is thin relative to its length. REGULATORY_EASING is the label I am least sure of: Bailey announces capital-regime changes 'to remove some anomalies' and openness to simplification, but the thrust of the speech is a DEFENCE of regulation against the deregulation push, so a human may reasonably drop it. Two things I deliberately did NOT label because no code in the closed 18 fits: (a) the frontier-AI cyber threat to financial stability ('represents a major threat to the security of systems and thus in our world to financial stability') - operational/cyber risk has no code; (b) the fifteen-year decline in UK potential supply growth from 2.8% to 1.3% - this is supply-side, and DEMAND_CONTRACTION would misdescribe it. Credit dimension is positive because Bailey judges UK banks to be in 'good health and resilience' with returns above cost of capital.",
+    "source_id": "boe-speeches",
+    "title": "Growth and regulation - speech by Andrew Bailey",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/03dc4546486dd1ae"
+  },
+  {
+    "doc_id": "062f53b0be020a59",
+    "dimensions": {
+      "inflation": -0.2,
+      "growth": -0.2,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": -0.6
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The economic outlook globally and for Switzerland has become considerably more uncertain against the backdrop of the conflict in the Middle East."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Given the conflict in the Middle East, the SNB's willingness to intervene in the foreign exchange market has increased."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.65,
+        "evidence": "However, due to the conflict in the Middle East and the increase in energy prices, growth is likely to slow somewhat in the short term, and inflation is likely to rise."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.8,
+    "summary": "The Swiss National Bank left its policy rate at 0% on 19 March 2026 and increased its willingness to intervene in foreign exchange markets given the Middle East conflict. Global growth is likely to slow and inflation to rise on higher energy prices; the franc appreciated significantly and the outlook is considerably more uncertain.",
+    "is_negative": false,
+    "notes": "This is the key-points digest of the March 2026 Quarterly Bulletin plus the company-talks report, not the full bulletin. I considered and rejected DEMAND_CONTRACTION: growth is only expected to 'slow somewhat', Swiss GDP grew in Q4 2025, an upturn is expected in the medium term and companies report robust turnover, which is not a contraction. I also rejected INFLATION_SURPRISE: Swiss inflation is 0.1% and the rise described is global, not a Swiss inflation surprise. CURRENCY_PRESSURE rests on the franc appreciating significantly and the SNB raising its stated readiness to intervene - franc STRENGTH, not weakness, which is the risk-relevant direction for a small open exporting economy here. Policy dimension is mildly positive because policy is accommodative and explicitly supportive; a human may prefer 0.0 given the intervention signal cuts the other way.",
+    "source_id": "snb-monetary-policy",
+    "title": "2026-03-25 - Quarterly Bulletin 1/2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/062f53b0be020a59"
+  },
+  {
+    "doc_id": "11c8ecfd3f82c493",
+    "dimensions": {
+      "inflation": -0.8,
+      "growth": 0.4,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.3,
+      "geopolitical": -0.4
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.95,
+        "evidence": "Core inflation is also coming in well above what I previously anticipated, driven by core goods prices, which have been increasing at a striking 5 percent annual pace so far this year."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "One shock is the Middle East conflict, which pushed energy prices higher and is likely to have some follow-on effect on other goods, such as food."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "This year, the economy has faced two unanticipated price shocks."
+      },
+      {
+        "risk_code": "RATE_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.55,
+        "evidence": "If we do not see signs of disinflation soon, I am prepared to act."
+      }
+    ],
+    "materiality": 0.8,
+    "confidence": 0.85,
+    "summary": "Federal Reserve Governor Lisa Cook says inflation at 3.7% remains far above target, with core goods prices rising about 5 percent annually. She judges employment risks diminished and inflation risks now dominant, citing the Middle East conflict and AI data-centre capital expenditure as unanticipated price shocks, and says she is prepared to act absent disinflation.",
+    "is_negative": false,
+    "notes": "Growth dimension is POSITIVE (resilient output, GDP 2.2% forecast, booming productivity) while inflation is strongly negative - a good illustration of why the vector must not be collapsed. RATE_SHOCK is my least certain label: Cook voted to hold rates and declines to predict the path, so this is a hawkish readiness signal rather than an announced move; a human may want to drop it or lower severity to low. COMMODITY_SHOCK is carried by a short but exact sentence naming two unanticipated price shocks; the energy component is spelled out in the adjacent sentence used for GEOPOLITICAL_ESCALATION. I did NOT label ASSET_BUBBLE for the $1.5 trillion data-centre buildout: Cook frames it as an inflationary demand/capex shock, never as a bubble. I did NOT label LABOUR_MARKET_STRESS: she says explicitly that employment risks have diminished and nearly all indicators point to stability, despite the low-hire environment hitting new entrants.",
+    "source_id": "fed-speeches",
+    "title": "Cook, Economic Outlook",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/11c8ecfd3f82c493"
+  },
+  {
+    "doc_id": "2c8dd1936a1fc53f",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.95,
+    "summary": "The Reserve Bank of India assigns Lead Bank responsibility for five newly formed districts in the Union Territory of Ladakh to the State Bank of India and allots district working codes. Purely administrative, with no market-relevant risk content.",
+    "is_negative": true,
+    "notes": "Clean negative. Administrative circular assigning lead-bank duties after a state government created new districts. High confidence, near-zero materiality - the textbook case CONTEXT.md describes. Nothing in it touches any of the six dimensions.",
+    "source_id": "rbi-notifications",
+    "title": "Formation of new districts in the Union Territory of Ladakh \u2013 Assignment of Lead Bank Responsibility",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/2c8dd1936a1fc53f"
+  },
+  {
+    "doc_id": "35de4589b119acc6",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.75,
+    "summary": "An FDIC notational vote record from July 31, 2026. The Board approved, without a meeting and with no votes against or abstentions, a Memorandum and Resolution for a Notice of Proposed Rulemaking on the Community Reinvestment Act and one on Extensions of Credit to Insiders of FDIC-supervised Institutions.",
+    "is_negative": true,
+    "notes": "The closest call among my negatives, flagged for the corrector. The document records approval of two proposed rulemakings, one of which is the FDIC counterpart of the Federal Reserve's Regulation O easing proposal also in this batch, so REGULATORY_EASING is tempting. I rejected it: this text is a vote tally and rule titles with no statement of direction, scope or effect, and no sentence in it could serve as an evidence span for easing or tightening without importing the content of a different document. Materiality is set above my other negatives to record that rulemaking is under way.",
+    "source_id": "fdic-latest",
+    "title": "July 31, 2026 \u2013 Notational Vote",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/35de4589b119acc6"
+  },
+  {
+    "doc_id": "39865c9d91fe4bd8",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The Swiss National Bank reports a profit of CHF 25.2 billion for the first half of 2026, driven by CHF 31.7 billion on foreign currency positions and offset by a CHF 6.4 billion valuation loss on gold. The SNB cautions that its result fluctuates strongly and only provisional annual conclusions are possible.",
+    "is_negative": true,
+    "notes": "A backward-looking accounting result for the SNB's own balance sheet, not a forward-looking risk assessment, so risks is empty. Materiality is set above the other negatives (0.25 rather than 0.05) because SNB half-year results feed the profit-distribution question that Swiss cantons and the Confederation follow, but no market participant would trade a risk view off this. I considered COMMODITY_SHOCK for the CHF 6.4 billion gold valuation loss (gold fell from CHF 110,919/kg at end-2025 to CHF 104,812/kg) and rejected it: a roughly 5.5% mark-to-market decline over six months, reported as an accounting line, is not a commodity shock. Dimensions are all 0.0: the document describes SNB portfolio outcomes, not the direction of any macro axis.",
+    "source_id": "snb-press-releases",
+    "title": "2026-07-31 - Interim results of the Swiss National Bank as at 30 June 2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/39865c9d91fe4bd8"
+  },
+  {
+    "doc_id": "3c66eae09b982300",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.95,
+    "summary": "The Bank of Canada publishes its 2027 calendar of policy interest rate announcements and Monetary Policy Report releases, reconfirms the remaining 2026 announcement dates, and lists dates for its surveys and Financial Stability Report. Scheduling information only, with no economic assessment.",
+    "is_negative": true,
+    "notes": "Clean negative. A publication calendar. It names future rate-announcement dates but says nothing whatsoever about the direction of rates, so labelling RATE_SHOCK or POLICY_UNCERTAINTY here would be exactly the manufactured label LABELLING.md warns against. Mild operational value to a desk that schedules around announcement days; no risk content.",
+    "source_id": "boc-press",
+    "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications - Bank of Canada",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/14/3c66eae09b982300"
+  },
+  {
+    "doc_id": "4af3271a80d211ac",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "From this date, market participants will be required to submit weekly position reports in accordance with the updated requirements, technical specifications and validation rules introduced by XML schema version v2.0."
+      }
+    ],
+    "materiality": 0.2,
+    "confidence": 0.85,
+    "summary": "ESMA confirms the new weekly commodity derivatives position reporting framework goes live on 3 September 2026, with market participants required to report under updated technical specifications and XML schema v2.0 after an earlier postponement.",
+    "is_negative": false,
+    "notes": "Close call. This is the go-live confirmation of an already-announced framework, so it is operational compliance news rather than a market event; materiality is deliberately low. I labelled REGULATORY_TIGHTENING because a new mandatory reporting obligation with a hard date is genuinely a tightening of the reporting perimeter, but a corrector who reads implementation-date confirmations as administrative should feel free to drop this to risks: [] / is_negative true. Horizon near_term (go-live is roughly two weeks after the observed date); immediate is arguable.",
+    "source_id": "esma-news",
+    "title": "ESMA confirms go-live for weekly commodity derivatives position reporting",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/4af3271a80d211ac"
+  },
+  {
+    "doc_id": "4ca8f575f8717aa6",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": -0.3,
+      "liquidity": -0.2,
+      "credit": 0.0,
+      "policy": -0.3,
+      "geopolitical": -0.7
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "immediate",
+        "confidence": 0.9,
+        "evidence": "The Iran war has led to sharply higher energy prices and transportation disruptions, diminishing growth prospects in oil-importing countries and boosting inflation worldwide."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Projections for inflation over the next year are revised up because of the jump in energy prices."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "CPI inflation will likely rise further in April to about 3%."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The labour market is soft, with subdued employment growth over the past year and job losses in sectors targeted by US tariffs."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "Consumer and government spending are supporting economic activity, while tariffs and trade uncertainty are weighing on exports and business investment."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.9,
+    "summary": "The Bank of Canada held the overnight rate at 2.25%. The Iran war has raised energy prices and disrupted transport, pushing near-term inflation toward 3%, while tariffs and trade uncertainty weigh on exports, investment and housing. The labour market is soft with unemployment at 6.5-7%. Governing Council is looking through the war's immediate inflation impact.",
+    "is_negative": false,
+    "notes": "The most risk-dense document in the batch. Two labels I considered and left out: SUPPLY_CHAIN_DISRUPTION (the 'transportation disruptions' clause is real but sits inside the sentence already used for GEOPOLITICAL_ESCALATION and is mentioned only once) and DEMAND_CONTRACTION (housing activity declined and Q4 2025 contracted, but growth has resumed and GDP is forecast at 1.2% rising to 1.7%, so contraction would overstate it). A human may reasonably add either. POLICY_UNCERTAINTY is attached to US trade/tariff policy, not to Bank of Canada policy, which is stated clearly. Liquidity is set to -0.2 for 'Financial conditions have been volatile'; credit is 0.0 because the document says nothing about credit quality or lending conditions.",
+    "source_id": "boc-press",
+    "title": "Bank of Canada maintains policy rate at 2\u00bc%",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/4ca8f575f8717aa6"
+  },
+  {
+    "doc_id": "5405c6a3d0f02dee",
+    "dimensions": {
+      "inflation": -0.3,
+      "growth": 0.4,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.6,
+        "evidence": "The second task force will review the Fed's balance sheet policies, including the ample-reserves regime and the composition of asset holdings."
+      }
+    ],
+    "materiality": 0.6,
+    "confidence": 0.75,
+    "summary": "In his first Semiannual Monetary Policy Report testimony, Federal Reserve Chairman Kevin Warsh reports the FOMC held the federal funds target at 3.5-3.75%, describes solid activity, accelerating AI-related business investment, a lagging housing sector and a stable labour market, and announces five task forces reviewing communications, balance sheet policy, data, productivity and inflation frameworks.",
+    "is_negative": false,
+    "notes": "Genuinely hard to score. Much of the text is ceremonial - a tribute to Alan Greenspan, remarks on the Fed's constitutional role - and the economic assessment is upbeat. The one substantive risk signal is that a new Chairman has put the Fed's operating framework, including the ample-reserves balance sheet regime and the inflation framework itself, under formal review; that is POLICY_UNCERTAINTY at a structural horizon. I considered INFLATION_SURPRISE and dropped it: Warsh acknowledges five years of elevated inflation and states the Committee's resolve, but reports no new or surprising inflation data, so the label would describe resolve rather than a surprise. Materiality is high-ish (0.6) despite the single label because a first testimony from a new Fed Chair is closely read for tone. Liquidity is 0.0 rather than negative: the balance sheet regime is named as a review topic, with no directional claim about liquidity conditions.",
+    "source_id": "fed-testimony",
+    "title": "Warsh, Semiannual Monetary Policy Report to the Congress",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/5405c6a3d0f02dee"
+  },
+  {
+    "doc_id": "5a0d604dbdfb38d7",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.2,
+      "credit": -0.1,
+      "policy": 0.3,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "With the proposed amendments, counterparties would no longer be required to exchange initial margin for either new or existing contracts if they are below the threshold."
+      }
+    ],
+    "materiality": 0.35,
+    "confidence": 0.85,
+    "summary": "The ESAs published a final report and draft RTS simplifying EMIR bilateral margin requirements, so counterparties below the EUR 8 billion initial margin threshold would stop exchanging initial margin on both new and legacy uncleared OTC derivative contracts. Awaiting Commission endorsement.",
+    "notes": "Severity is awkward for an easing code: severity is defined as how bad the risk is in the world, and this is relief rather than harm, so I used low. Horizon near_term reflects that this is a draft RTS still needing Commission adoption and Parliament/Council scrutiny; a corrector who scores by the durability of the change rather than by when it lands could reasonably say structural. The credit dimension of -0.1 is my inference (less initial margin means more uncollateralised counterparty exposure); the document itself does not say that, so it is the one dimension I would not defend hard.",
+    "is_negative": false,
+    "source_id": "esma-news",
+    "title": "EBA, EIOPA and ESMA propose amendments to bilateral margin requirements",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/5a0d604dbdfb38d7"
+  },
+  {
+    "doc_id": "5e723e9dbb3c36fc",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "The Reserve Bank of India announces the premature redemption price for Sovereign Gold Bond 2021-22 Series V, due 17 August 2026, at Rs 15,295 per unit, based on the simple average of the three previous business days' IBJA closing prices for 999 purity gold. Routine scheme administration.",
+    "is_negative": true,
+    "notes": "Negative. The redemption price is mechanically derived from published gold prices, so it carries no view and no risk. Materiality is 0.1 rather than 0.05 only because SGB holders act on the date and price; it is operational information, not a signal. Nothing here supports a COMMODITY_SHOCK label - a redemption price is not a statement about gold price direction.",
+    "source_id": "rbi-press-releases",
+    "title": "Press Releases | Official Website of Reserve Bank of India",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/14/5e723e9dbb3c36fc"
+  },
+  {
+    "doc_id": "61a7bae109af084a",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "Each task force will carefully consider whether policymakers' means and methods, analytical tools and policy approaches can be improved upon."
+      }
+    ],
+    "materiality": 0.4,
+    "confidence": 0.7,
+    "summary": "The Federal Reserve announces the leadership and objectives of five task forces on communications, balance sheet policy, data, productivity and jobs, and inflation frameworks, co-led by external advisers. Chairman Kevin Warsh says each will consider whether policymakers' means, methods and policy approaches can be improved upon. Largely an announcement of names and remits.",
+    "is_negative": false,
+    "notes": "The closest call in the batch, and a human should look at it. Read one way this is a personnel announcement - a list of who sits on which committee - which CONTEXT.md's own example says is trustworthy and irrelevant. Read the other way, the Fed is telling the market that its inflation framework and its balance sheet regime are formally up for revision, which is a real policy-uncertainty signal and the reason I did not mark it a negative. I set severity to low and confidence to 0.5 to reflect that. The evidence span is a quotation from Chairman Kevin Warsh inside a Federal Reserve press release; it is verbatim from the document, but note the speaker is Warsh, not the Board. This document overlaps heavily with 5405c6a3d0f02dee, which announces the same five task forces; they are not near-duplicates but they carry the same signal.",
+    "source_id": "fed-press-monetary",
+    "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/61a7bae109af084a"
+  },
+  {
+    "doc_id": "63b5aa2e9c28bbbf",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.03,
+    "confidence": 0.95,
+    "summary": "The Swiss National Bank announces that Ulrich Bindseil will become Director of the Study Center Gerzensee on 1 January 2027, succeeding Martin Brown, who becomes Head of the SNB's Economic Affairs division from 1 October 2026. A personnel announcement with no market-relevant risk content.",
+    "is_negative": true,
+    "notes": "Clean negative, and almost exactly CONTEXT.md's stated example of a trustworthy but irrelevant central bank publication. The lowest materiality in the batch. Martin Brown moving to head the SNB's Economic Affairs division is an internal appointment, not a policy signal.",
+    "source_id": "snb-press-releases",
+    "title": "2026-08-17 - New Director at Study Center Gerzensee",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/63b5aa2e9c28bbbf"
+  },
+  {
+    "doc_id": "6a6b911f81d57aa0",
+    "dimensions": {
+      "inflation": -0.6,
+      "growth": -0.1,
+      "liquidity": -0.2,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": -0.5
+    },
+    "risks": [
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The resulting spike in the price of oil, shown in figure 1, and related products has lowered real incomes and triggered a worsening of financial conditions more broadly."
+      },
+      {
+        "risk_code": "SUPPLY_CHAIN_DISRUPTION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "Global supply chains for oil and other energy-intensive goods have come under stress."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "While oil prices have declined from the recent peak, considerable uncertainty remains in the region, which may still weigh on economic activity and inflation."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The quick succession of shocks raises the risk that inflation becomes entrenched and inflation expectations become unanchored."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "Of course, this energy shock also overlaps with the shock stemming from a significant change to trade policy."
+      },
+      {
+        "risk_code": "RATE_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "That said, in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.85,
+    "summary": "Fed Vice Chair Jefferson frames the Middle East energy shock and AI as the two shocks facing the FOMC. He warns of inflation becoming entrenched and expectations unanchoring, notes worsened financial conditions, and says he would reconsider the current 3-1/2 to 3-3/4 percent stance if inflation does not cool.",
+    "is_negative": false,
+    "notes": "RATE_SHOCK is the least certain label: Jefferson only says it 'could be appropriate to reconsider our current policy stance', a conditional hawkish hint rather than a signalled move; a corrector may prefer to drop it or downgrade severity to low. The speech's AI discussion is genuinely two-sided (upward or downward pressure on inflation, r* up or down) and I deliberately attached no risk code to it. LABOUR_MARKET_STRESS was considered and rejected: the speech says unemployment 'is near a level that most observers view as consistent with maximum employment'.",
+    "source_id": "fed-speeches",
+    "title": "Jefferson, Navigating Economic Shocks: A Monetary Policymaker\u2019s Perspective",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/6a6b911f81d57aa0"
+  },
+  {
+    "doc_id": "6d8ec91216e231a1",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "A Treasury SSBCI FAQ confirming that foreign-origin private capital, including foreign sovereign wealth fund investment, can count as private financing under SSBCI rules, subject to all other SSBCI requirements and any CFIUS filing obligations that may be triggered.",
+    "is_negative": true,
+    "notes": "Administrative programme guidance. The CFIUS and sovereign-wealth-fund content looks geopolitical at a glance but is a restatement of existing filing law, not a new restriction or a new risk, so I did not reach for GEOPOLITICAL_ESCALATION or REGULATORY_TIGHTENING. Policy is +0.1 for the explicitly open-investment stance the document quotes; every other axis is genuinely silent.",
+    "source_id": "treasury-latest",
+    "title": "3. Can Foreign Capital Count as Private Financing for Purposes of SSBCI Rules? [7/22/2026]",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/6d8ec91216e231a1"
+  },
+  {
+    "doc_id": "72657df4b28fca04",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": -0.3,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": -0.7
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The economic outlook globally and for Switzerland remains subject to high uncertainty, above all because the situation in the Middle East is still fragile."
+      },
+      {
+        "risk_code": "SUPPLY_CHAIN_DISRUPTION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The closure of the Strait of Hormuz has had a significant impact on companies' purchase prices."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "This increase is due to imported inflation, which rose markedly owing to the significantly higher prices for oil products."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Furthermore, inflation is likely to remain elevated for the time being."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.55,
+        "evidence": "If necessary, the SNB has an increased willingness to intervene in the foreign exchange market."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.8,
+    "summary": "SNB held its policy rate at 0% in June 2026. Global growth has weakened and inflation risen on the Middle East conflict and higher raw material prices; the Strait of Hormuz closure is lifting Swiss firms' purchase prices. Swiss inflation rose to 0.6%; GDP growth is projected around 1% for 2026.",
+    "is_negative": false,
+    "notes": "CURRENCY_PRESSURE is the weakest label here: 'increased willingness to intervene in the foreign exchange market' is close to standing SNB language, and the report elsewhere says the franc 'depreciated somewhat', which is not the direction the SNB usually worries about. A corrector may reasonably drop it. INFLATION_SURPRISE is scored medium rather than high because Swiss inflation is only 0.6%; the elevated-inflation claim is mainly about the global picture. SUPPLY_CHAIN_DISRUPTION and COMMODITY_SHOCK overlap on the same underlying energy shock but I kept both because the document gives each its own distinct sentence.",
+    "source_id": "snb-monetary-policy",
+    "title": "2026-06-24 - Quarterly Bulletin 2/2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/72657df4b28fca04"
+  },
+  {
+    "doc_id": "773084bf36ee6077",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.95,
+    "summary": "The FCA announced Sabina Saini and Darine Obeid as financial services attaches for India and the UAE, expanding its overseas network alongside Washington DC, Brussels and Singapore, with biographies of both appointees.",
+    "is_negative": true,
+    "notes": "A staff appointment announcement, which is the canonical negative in CONTEXT.md: trustworthy source, no market relevance. High confidence, near-zero materiality. No doubt on this one.",
+    "source_id": "fca-news",
+    "title": "FCA expands global presence with new attach\u00e9s in India and UAE",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/773084bf36ee6077"
+  },
+  {
+    "doc_id": "777d6493e5696512",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.85,
+    "summary": "FINRA interpretive FAQs on the Rule 3220 gift limit and the non-cash compensation rules, covering disaster-relief donations to institutional customer employees, food and beverage at virtual entertainment events, and gift aggregation by third-party distributors.",
+    "is_negative": true,
+    "notes": "All three FAQ answers are permissive readings of existing rules, so a case exists for REGULATORY_EASING at low severity. I did not label it: these are USD 100-per-year gift-limit interpretations with no plausible market consequence, and labelling them would be exactly the manufactured label the brief warns against. Flagging it so a corrector can add it if the golden set wants conduct-rule interpretations captured. Dimensions left at 0.0 throughout because a gift-limit FAQ carries no macro policy sentiment.",
+    "source_id": "finra-latest",
+    "title": "Gifts/Business Entertainment/Non-Cash Compensation FAQs",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/777d6493e5696512"
+  },
+  {
+    "doc_id": "7d039bc9a7bb6b50",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": -0.4
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "The obituary of multilateralism that you often read about highlights withdrawals from international organizations or agreements, strains in the rules-based system of trade, and the breakdown of security arrangements that were long presumed to be robust."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.55,
+        "evidence": "If rules diverge too widely, risk migrates to the path of least resistance."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.6,
+    "summary": "The FSB Secretary General argues multilateralism remains alive in financial regulation despite a shifted consensus, warns that divergent rules push risk toward the weakest link, and offers five practical rules for keeping international cooperation working.",
+    "is_negative": false,
+    "notes": "The document I am least settled on. The speech's own thrust is reassuring: the speaker explicitly says the FSB is open for business and that what happened is a change in consensus, not a collapse of cooperation. Against that, it names real geopolitical deterioration and a real mechanism by which regulatory divergence builds vulnerabilities, and the speaker endorses those developments as real and consequential in the sentence immediately after my GEOPOLITICAL_ESCALATION span. Two caveats a corrector should weigh. (1) That span, read alone, is the speaker characterising the 'obituary' others write rather than asserting it himself; I chose it because it is the only sentence that names the developments, and the endorsement follows it, but a stricter reading of speaker fidelity would drop the label. (2) The POLICY_UNCERTAINTY span is conditional ('If rules diverge too widely'), a general mechanism rather than a claim that divergence has occurred. Both confidences are set low to reflect this. risks: [] with materiality around 0.2 is a defensible alternative for the whole document, since it is a speech rather than an event.",
+    "source_id": "fsb-news",
+    "title": "Multilateralism, Utopia, and the Financial Stability Board",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/7d039bc9a7bb6b50"
+  },
+  {
+    "doc_id": "7f2eb6aca5f7486b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "Bank of England weekly return for 5 August 2026: a balance-sheet table of sterling and foreign currency assets and liabilities, with the prior week's figures for comparison. No narrative, no assessment, no policy content.",
+    "is_negative": true,
+    "notes": "Pure statistical return with no prose at all. Reserves balances fell about GBP 4.4bn and short-term repo about GBP 5.4bn week on week, but the document makes no claim about that and I will not label a risk off my own arithmetic. All six dimensions are 0.0 deliberately: the document asserts nothing on any axis.",
+    "source_id": "boe-publications",
+    "title": "Bank of England Weekly Report 5 August 2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/7f2eb6aca5f7486b"
+  },
+  {
+    "doc_id": "85eb2ff365b608d1",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "The proposed amendments would also require banks to incorporate the Financial Crimes Enforcement Network's anti-money laundering priorities into their risk assessment processes."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.6,
+    "summary": "The Federal Reserve Board requested comment on a proposal to amend its anti-money laundering programme requirements for banks, aligning with proposals from four other agencies. Banks would allocate AML resources by risk and incorporate FinCEN priorities into risk assessments. Comments are due 60 days after Federal Register publication.",
+    "is_negative": false,
+    "notes": "Genuinely close call and my lowest-confidence document. The proposal cuts both ways: new obligations (FinCEN priorities in risk assessments) read as tightening, while 'the Federal Reserve would focus supervision and enforcement activities on significant failures to implement the program' reads as easing. It is also only a proposal for comment, not a final rule. A corrector who calls this administrative prose and marks it is_negative with risks: [] would not be wrong, and I would not argue hard against them. Per CONTEXT.md's ruling on the policy axis, the axis tracks monetary and fiscal stance only, so this prudential rulemaking is carried by REGULATORY_TIGHTENING alone and policy is 0.0.",
+    "source_id": "fed-press-bcreg",
+    "title": "Federal Reserve Board requests comment on a proposal to amend its requirements for banks to maintain anti-money laundering programs",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/85eb2ff365b608d1"
+  },
+  {
+    "doc_id": "89fe5778ed6ba187",
+    "dimensions": {
+      "inflation": -0.4,
+      "growth": 0.2,
+      "liquidity": 0.3,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": -0.7
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "There are still important risks and uncertainties related to the war in the Middle East and US trade policy."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Oil prices are still lower than their peak in April but the situation in the Middle East remains volatile."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "CPI inflation rose further to 3.2% in May, mainly because of higher gasoline prices linked to the war in the Middle East."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Labour market conditions have remained soft, reflecting ongoing economic slack."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "Although the Canada-US-Mexico Agreement is now subject to annual reviews, more businesses report they are finding ways to navigate through the uncertainty."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "This differential has contributed to the depreciation of the Canadian dollar."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.9,
+    "summary": "The Bank of Canada held the overnight rate at 2.25%. Growth is picking up and inflation is projected to ease from 3.2% in May, but the war in the Middle East and US trade policy remain important risks. Labour market conditions stay soft with unemployment at 6.5%.",
+    "is_negative": false,
+    "notes": "POLICY_UNCERTAINTY uses the CUSMA annual-review sentence rather than the Middle East / US trade policy sentence, to keep it from duplicating the GEOPOLITICAL_ESCALATION evidence; the chosen sentence is partly reassuring in tone, which is why severity is medium and confidence only 0.7. DEMAND_CONTRACTION was considered and rejected: growth has resumed, consumer spending is solid, and the weakness is described as past tense. Growth dimension is only mildly positive because 2026 GDP growth is projected at 0.7% with slack still being absorbed.",
+    "source_id": "boc-press",
+    "title": "Bank of Canada maintains the policy rate at 2\u00bc% - Bank of Canada",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/14/89fe5778ed6ba187"
+  },
+  {
+    "doc_id": "8d951f4d72900ce5",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "The PRA will hold a hybrid industry roundtable on 17 September 2026 on CP11/26, its consultation on a tailored regime for single-parent captive insurers, and sets out who should attend and how to register before the 14 October 2026 consultation close.",
+    "is_negative": true,
+    "notes": "Event logistics, so I treated it as a negative. The underlying CP11/26 proposal, a proportionate regime with tailored capital, reporting, authorisation and supervisory requirements for captives, would arguably be REGULATORY_EASING, and the document does describe it verbatim in one sentence. I did not label it because the document announces a meeting about the consultation rather than any policy decision. If the golden set wants the consultation's substance captured wherever it is mentioned, this becomes REGULATORY_EASING, low severity, near_term. Policy is +0.1 for the proportionate direction.",
+    "source_id": "boe-pra-publications",
+    "title": "The PRA will hold a captive insurance industry roundtable",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/8d951f4d72900ce5"
+  },
+  {
+    "doc_id": "923f3fb6e1bcc06f",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": 0.2,
+      "liquidity": 0.4,
+      "credit": 0.2,
+      "policy": -0.1,
+      "geopolitical": -0.3
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "So, whatever, benign inflation that we were in is, obviously, going forward, is not there."
+      },
+      {
+        "risk_code": "RATE_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "And if there is any need to recalibrate policy rates because of that, then appropriate action will be taken."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "And it will be our endeavour that the trajectory for Rupee remains orderly, and there is no disruptive movement or there is no expectation, you know, self-fulfilling expectations getting built into the exchange rate."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Going forward, we really don't know as to how whether they'll be higher, they'll be lower."
+      }
+    ],
+    "materiality": 0.8,
+    "confidence": 0.75,
+    "summary": "RBI post-policy press conference, 5 August 2026. Governor Malhotra says the MPC is neither dovish nor hawkish, targets headline inflation over the medium term, and flags that benign inflation is behind them. FCNR(B) inflows around $40 billion have fortified the external position; US tariff outcomes remain unquantifiable.",
+    "is_negative": false,
+    "notes": "Speaker attribution is the main hazard in this document: it is a Q&A transcript in which journalists assert far more alarming things than the RBI officials do. Every span above is the Governor's own words. I deliberately did NOT label GEOPOLITICAL_ESCALATION even though West Asia comes up repeatedly, because the escalation claims belong to journalists (Lalatendu Mishra, Saurav Mukherjee, Soumyajit Saha) and the RBI speakers consistently answer with resilience; the geopolitical dimension is set to -0.3 to record the topic without a mis-sourced label. I also rejected BANKING_SECTOR_STRESS: Ekta Suri alleges window-dressing and bad-loan removal, but Malhotra says it is 'not a special concern for us' and DG Swaminathan says the banking and NBFC sector 'is quite resilient'. Labelling stress here would mean quoting the question as if it were the answer, which is exactly the failure this brief warns about. RATE_SHOCK is conditional ('if there is any need to recalibrate') and could reasonably be dropped.",
+    "source_id": "rbi-speeches",
+    "title": "Edited Transcript of the Reserve Bank of India\u2019s Post-Monetary Policy  Press Conference: August 5, 2026 (Wednesday) -",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/923f3fb6e1bcc06f"
+  },
+  {
+    "doc_id": "94826fcab8a05618",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": 0.5,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": -0.4
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.9,
+    "summary": "The FOMC voted 12-0 to hold the federal funds rate target range at 3-1/2 to 3-3/4 percent and reaffirmed ample reserves. Activity is expanding solidly despite elevated uncertainty tied to the Middle East conflict; inflation remains above the 2 percent goal, partly reflecting energy supply shocks.",
+    "is_negative": false,
+    "notes": "The inflation sentence would equally support COMMODITY_SHOCK and SUPPLY_CHAIN_DISRUPTION ('supply shocks ... including energy'). I attached only INFLATION_SURPRISE rather than hang three codes off one clause; a corrector who wants COMMODITY_SHOCK added has a fair case and the same span verifies for it. Growth is +0.5 on 'expanding at a solid pace', strong productivity and capital investment, and job gains keeping pace.",
+    "source_id": "fed-press-monetary",
+    "title": "Federal Reserve issues FOMC statement",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/94826fcab8a05618"
+  },
+  {
+    "doc_id": "9a5d1fac570f48ff",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "immediate",
+        "confidence": 0.7,
+        "evidence": "It has been decided that the following advances extended in India will be excluded from calculation of Adjusted Net Bank Credit (ANBC)"
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.7,
+    "summary": "RBI amends the Priority Sector Lending Targets and Classification Directions so that advances against fresh FCNR(B) deposits of three to five years and NRE term deposits of three years or more, mobilised in the specified windows, are excluded from Adjusted Net Bank Credit. Effective immediately.",
+    "is_negative": false,
+    "notes": "Borderline between a real regulatory signal and administrative prose. It is a technical conforming amendment, but its substance is a genuine relaxation for banks: those deposits already carry CRR/SLR exemption and the matching advances now drop out of the PSL base. A corrector who marks this is_negative with risks: [] has a defensible position. I did NOT label CURRENCY_PRESSURE even though the whole FCNR(B)/NRE swap package is plainly aimed at attracting dollar inflows, because this document never says so - that would be inference, not evidence. Per CONTEXT.md's ruling on the policy axis, the prudential change is carried by REGULATORY_EASING alone and policy is 0.0; credit is 0.0 for the same reason, since the document makes no claim about credit conditions themselves. Liquidity is +0.2 for the CRR/SLR exemption and USD-Rupee swap facility the circular recites, which are monetary-liquidity facts rather than the rule change itself.",
+    "source_id": "rbi-notifications",
+    "title": "Reserve Bank of India (Priority Sector Lending \u2013 Targets and Classification) Second Amendment Directions, 2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/9a5d1fac570f48ff"
+  },
+  {
+    "doc_id": "a49e691fa76525a5",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.5,
+    "summary": "The FDIC Board met in open session and approved three notices of proposed rulemaking, on resolution submissions for covered insured depository institutions, on assessment thresholds and rate schedules, and on disclosure of information, each carried unanimously by Chairman Hill and Directors Gould and Vought.",
+    "is_negative": true,
+    "notes": "The genuinely frustrating one. The underlying subject matter, bank resolution planning and deposit insurance assessments, is material, but the extracted text contains only rulemaking titles, a pointer to materials held elsewhere, and a vote table. Nothing in it establishes direction: 'Resolution Submissions Required' reads as tightening from the title alone, but a proposal can equally narrow the population that must submit, and the assessments proposal could cut either way. Labelling REGULATORY_TIGHTENING here would be inferring policy direction from a heading, so I left risks empty. Materiality is set at 0.25 rather than near zero because the subject matter is real even though the text is thin, which is why my own confidence is only 0.5. If a corrector has the linked materials, this document probably deserves a label that this extraction cannot support.",
+    "source_id": "fdic-latest",
+    "title": "June 25, 2026 \u2013 Open Meeting",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/a49e691fa76525a5"
+  },
+  {
+    "doc_id": "a62e0e955f91d1ae",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.12,
+    "confidence": 0.85,
+    "summary": "The PRA finalises its April 2026 low impact amendments consultation, clarifying proportional consolidation of participations by voting rights, aligning the countercyclical buffer technical standard with the Basel 3.1 and CRR restatement rulebook, and making minor uncontested corrections to netting set, operational incident and credit risk rules.",
+    "is_negative": true,
+    "notes": "Long but self-described low impact: technical corrections, cross-reference fixes and clarifications, with one consultation response received and no substantive policy change. The document repeatedly states the corrections do not change the PRA's policy. Length is not materiality, so this is a negative despite being nearly 2,000 words. The proportional consolidation clarification is the only item with any prudential bite, and it is a clarification of scope rather than a new requirement, so I did not label REGULATORY_TIGHTENING.",
+    "source_id": "boe-pra-publications",
+    "title": "LIAF02/26 \u2013 Low Impact Amendments Finalisation July 2026",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/a62e0e955f91d1ae"
+  },
+  {
+    "doc_id": "aa60f2a473f52def",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.02,
+    "confidence": 0.9,
+    "summary": "An FDIC closed Board meeting page whose extracted content is almost entirely site boilerplate: a government site notice, a contact for further information about the meeting, PDF reader help, and the FDIC's standard about-us paragraph.",
+    "is_negative": true,
+    "notes": "Extraction quality note for the corrector: this document contains no meeting substance at all. The only meeting-specific line is the contact address for further information. My high confidence is confidence that the extracted text says nothing, not confidence about what the closed meeting covered. If the source page did carry an agenda, the extractor lost it, and this document is arguably unfit for the golden set rather than a true negative.",
+    "source_id": "fdic-latest",
+    "title": "June 25, 2026 \u2013 Closed Meeting",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/aa60f2a473f52def"
+  },
+  {
+    "doc_id": "b01d2e24e19e7c21",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.65,
+        "evidence": "The workshop examined how increased automation, speed, and reliance on shared technical dependencies may amplify operational risks and create common points of failure across firms."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.7,
+    "summary": "Minutes of the fourth Bank of England / FCA AI Consortium meeting. Four workshops reported on GenAI explainability, AI-accelerated contagion, concentration among AI providers, and AI edge cases. Members discussed frontier-model cyber implications, governance keeping pace with capability, and safe deployment of agentic tools.",
+    "is_negative": false,
+    "notes": "Close to a negative and treated as near-negative in scoring: materiality 0.3, all six dimensions 0.0. It announces no policy, no data and no market event, but it does carry an explicit, sourced financial-stability contagion analysis, so CONTAGION_RISK is labelled at moderate confidence. This is prospective analysis by a consultative body, not observed stress - severity medium and horizon structural reflect that. I rejected SUPPLY_CHAIN_DISRUPTION for the AI-provider concentration discussion (that code is about goods and inputs, and stretching it to third-party technology dependency would be inventing coverage) and LABOUR_MARKET_STRESS for the AI skills-gap discussion (a sectoral talent shortage is not macro labour stress).",
+    "source_id": "boe-news",
+    "title": "Artificial Intelligence Consortium minutes \u2013 June 2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/b01d2e24e19e7c21"
+  },
+  {
+    "doc_id": "b2bd4e725cabebe4",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": -0.1,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.8,
+    "summary": "A Treasury SSBCI FAQ on programme duration: the TA Grant Program and SBOP run to the end of grantees' periods of performance, all undisbursed SSBCI funding is rescinded on 30 September 2030, extension requests beyond the five-year and three-year caps will be denied, and no further tranches are disbursed during approved extensions.",
+    "is_negative": true,
+    "notes": "This one has more content than the other Treasury FAQ: a statutory rescission of undisbursed funding, a hard cut-off for disbursement requests, and a stated intent to deny extensions. That is a real fiscal wind-down, and I considered whether it belongs under any of the 18 codes. None fits. It is not credit deterioration, not a default event, and not policy uncertainty (the FAQ removes uncertainty rather than creating it). Rather than force it into the nearest code I left risks empty, which is the closed-taxonomy rule working as intended. The small negative growth and policy scores record the restrictive direction without inventing a code. Flagging in case the golden set would prefer DEMAND_CONTRACTION here; I think that would be a stretch for a small-business technical assistance grant programme with a 2030 horizon.",
+    "source_id": "treasury-latest",
+    "title": "9. How long will Treasury operate the SSBCI TA Grant Program and SBOP? [05/11/2026]",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/b2bd4e725cabebe4"
+  },
+  {
+    "doc_id": "b72c1ee4a05de89b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.85,
+    "summary": "The FCA fined and banned two former senior managers of Blue Horizon Asset Management for falsifying documents and making misleading statements during attempted acquisitions of a UK bank and a football club. A firm-specific individual conduct enforcement action with no macro or sector-wide implication.",
+    "is_negative": true,
+    "notes": "Considered and rejected REGULATORY_TIGHTENING: this is enforcement of existing conduct rules against two individuals, not a change in regulatory stance, and none of the 18 codes covers individual fraud/conduct. Genuinely newsworthy but not market-material, so is_negative=true with a small negative policy tilt (an active enforcement posture). If a human corrector prefers to treat individual enforcement as REGULATORY_TIGHTENING, the span 'The FCA found that Mr Taylor and Ms Toni acted dishonestly over an extended period.' is verbatim and available.",
+    "source_id": "fca-news",
+    "title": "CEO banned for false and misleading statements made in attempt to buy bank and football club",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/b72c1ee4a05de89b"
+  },
+  {
+    "doc_id": "c423ea6546ebf59b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": -0.1,
+      "liquidity": -0.1,
+      "credit": 0.2,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "the FPC announced a meaningful package of reforms to strengthen the usability and releasability of regulatory buffers and adjust the leverage framework to address unintended consequences"
+      },
+      {
+        "risk_code": "LIQUIDITY_STRESS",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "In particular, hedge funds contribute significantly to market liquidity, but they are also active users of derivatives and repo financing, both of which can result in very high levels of leverage, which, if unwound abruptly, could be destabilising to markets."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "And to assess whether shocks originating in non-bank finance could amplify stress or impair the provision of financing to the real economy."
+      }
+    ],
+    "materiality": 0.5,
+    "confidence": 0.75,
+    "summary": "Bank of England Executive Director Nathanael Benjamin argues the three functions of money should frame the reach of financial policy. He defends bank capital levels, notes the FPC's July 2026 buffer-usability and leverage reforms, and argues against entity-level regulation of hedge fund leverage in favour of activity-based measures for core markets.",
+    "is_negative": false,
+    "notes": "Mostly a conceptual framework speech; the three labels attach to its concrete passages. REGULATORY_EASING is a directional read the speaker would contest - he states explicitly that the package is 'not to trade off the overall resilience of the banking system' - but the announced reforms do increase buffer usability and relax leverage-framework frictions, so the code fits even if the intent is framed as neutral. Policy dimension is +0.3 on that easing plus his argument against extending bank-style regulation to non-banks. BANKING_SECTOR_STRESS was rejected: the speech says bank lending has increased and UK bank returns exceed their cost of capital. Policy is 0.0 under CONTEXT.md's ruling: the FPC buffer-usability and leverage reforms are prudential rulemaking, carried by REGULATORY_EASING, and this speech says nothing about monetary or fiscal stance. This document is close to the case that ruling was written for. Credit stays +0.2 on the observed claim that bank lending has increased, which is a credit-conditions fact and not the rule change.",
+    "source_id": "boe-speeches",
+    "title": "It\u2019s all about the role of money - speech by Nathana\u00ebl Benjamin",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/c423ea6546ebf59b"
+  },
+  {
+    "doc_id": "c4cc15e96080ff01",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.3,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The FXJSC semi-annual survey of 25 institutions found average daily UK FX turnover reached a record $4,609 billion in April 2026, up 20% on October 2025 and 14% year on year. Growth was broad based across instruments, with FX swaps up $332 billion and USD/EUR still the largest pair.",
+    "is_negative": true,
+    "notes": "A routine statistical release with no risk assertion in it; none of the 18 codes applies to record FX turnover, so risks is empty. Liquidity is scored +0.3 because deeper, growing turnover is the risk-favourable direction on that axis. One could argue a 20% half-on-half jump partly reflects hedging demand under stress, but the document offers no such interpretation and I did not supply one.",
+    "source_id": "boe-news",
+    "title": "Results of the Semi-Annual FX Turnover Surveys in April 2026",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/c4cc15e96080ff01"
+  },
+  {
+    "doc_id": "c65515efea12106a",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.12,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve, FDIC and OCC jointly described enhanced security procedures for reviewing highly sensitive bank information during examinations, including on-site review, and committed to notifying banks of any material data breach within 72 hours. Procedural supervisory housekeeping with no market-moving content.",
+    "is_negative": true,
+    "notes": "Deliberately empty. The only hazard discussed is cybersecurity/confidentiality of supervisory information, which has no member in the closed 18-code taxonomy. REGULATORY_TIGHTENING was considered and rejected: the enhanced procedures bind the agencies' own handling of data, not banks' regulatory obligations.",
+    "source_id": "fed-press-bcreg",
+    "title": "Agencies issue joint statement on handling of highly sensitive information during bank examinations",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/c65515efea12106a"
+  },
+  {
+    "doc_id": "c836af17feaba1b4",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.08,
+    "confidence": 0.9,
+    "summary": "A meeting readout: the FSB Regional Consultative Group for Sub-Saharan Africa met in Mauritius in July 2026 and listed the topics it discussed, including regional vulnerabilities, cross-border payments, stablecoins and extreme weather. No findings, positions or assertions of risk are reported.",
+    "is_negative": true,
+    "notes": "The bulleted agenda items name risk topics ('global and regional financial vulnerabilities', 'vulnerabilities from extreme weather events') but the document only says they were discussed. An agenda item is not an assertion that the risk is present or worsening, so no risk label. All six dimensions 0.0 deliberately: the document takes no position on any axis.",
+    "source_id": "fsb-news",
+    "title": "FSB Regional Consultative Group for Sub-Saharan Africa meets in Mauritius",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/c836af17feaba1b4"
+  },
+  {
+    "doc_id": "c86a43cb997c9911",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.3,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The proposal would modernize the framework and increase flexibility for certain mutual banks to raise capital."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve Board requested comment on a proposal to modernize rules for mutual banking organizations, unchanged since 1993 and described as overly burdensome. It would increase flexibility to raise capital, clarify which instruments count as regulatory capital and reduce procedural burdens. Comments due 60 days after Federal Register publication.",
+    "is_negative": false,
+    "notes": "Easing is unambiguous in the text. Materiality kept low because the affected population is small: the document itself says more than 90 percent of these institutions hold less than $3 billion in total assets. Horizon is near_term rather than structural because this is a comment-stage proposal, not a final rule; a corrector who scores the eventual rule rather than the proposal would prefer structural.",
+    "source_id": "fed-press-all",
+    "title": "Federal Reserve Board requests comment on a proposal to modernize rules for mutual banking organizations",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/c86a43cb997c9911"
+  },
+  {
+    "doc_id": "caf060dda050a7ab",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "An evergreen FINRA compliance reference consolidating the Regulatory Notice 11-25, 12-25 and 12-55 questions and answers on Rule 2111 (Suitability), organised by topic. Interpretive guidance on existing obligations with no new requirement, effective date or change of stance.",
+    "is_negative": true,
+    "notes": "Long (15k words) but uniformly administrative. Checked for a new rule, amendment or effective date; the only 'new rule' references are to Rule 2111 as it stood in 2012 relative to its NASD predecessor, i.e. historical. No REGULATORY_TIGHTENING: a consolidation of decade-old guidance changes nothing. The document discusses investment risk generically (speculative securities, margin, reverse convertibles) but only as illustrations of a suitability standard, never as a market condition.",
+    "source_id": "finra-latest",
+    "title": "FINRA Rule 2111 (Suitability) FAQ",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/caf060dda050a7ab"
+  },
+  {
+    "doc_id": "d2573e81c6e91aa3",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.2,
+      "liquidity": 0.2,
+      "credit": -0.1,
+      "policy": 0.5,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "A broader range of qualifying banks can now use a simple leverage ratio to measure capital adequacy instead of the complex risk-based capital framework."
+      },
+      {
+        "risk_code": "CREDIT_DETERIORATION",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.55,
+        "evidence": "Additionally, though bank lending to this sector has grown rapidly in recent years, supervisory monitoring and Federal Reserve surveys show that banks have tightened lending standards for NBFIs based on concerns about underwriting and collateral quality."
+      }
+    ],
+    "materiality": 0.6,
+    "confidence": 0.8,
+    "summary": "Vice Chair for Supervision Bowman testified to the House Financial Services Committee that the banking system remains sound with strong capital and liquidity, while non-bank financial institutions capture a growing share of lending. She catalogued a broad deregulatory programme: community bank leverage ratio reform, capital framework modernization, CAMELS revision, MRA recalibration and Regulation O thresholds.",
+    "is_negative": false,
+    "notes": "REGULATORY_EASING is the dominant and confident label; the whole testimony is a deregulation and tailoring agenda. CREDIT_DETERIORATION is the genuine close call and is scored low severity / 0.55 confidence deliberately: the credit concern is about NBFI counterparties rather than bank asset quality, and Bowman explicitly hedges elsewhere that delinquencies 'remain within historical averages'. A corrector who reads this document as net credit-positive should drop that label; I judged the NBFI underwriting/collateral sentence too explicit to omit. Cyber and AI risk are discussed at length but have no code in the closed taxonomy, so they are unlabelled.",
+    "source_id": "fed-testimony",
+    "title": "Bowman, Supervision and Regulation",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/d2573e81c6e91aa3"
+  },
+  {
+    "doc_id": "d393dac4bc894fd7",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.9,
+    "summary": "FINRA guidance on which line of the Supplemental Statement of Income broker-dealers should use for particular revenue and expense items, cross-referenced to FOCUS Report lines. Pure regulatory form-completion mechanics with no market content of any kind.",
+    "is_negative": true,
+    "notes": "The clearest negative in the batch. Mentions swaps, REITs, unregistered offerings and clearing fees, but only as reporting categories on a form; nothing is asserted about any of them. All six dimensions 0.0.",
+    "source_id": "finra-latest",
+    "title": "Supplemental Statement of Income (SSOI) Frequently Asked Questions",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/d393dac4bc894fd7"
+  },
+  {
+    "doc_id": "d613f12f39c4c394",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.1,
+      "liquidity": 0.0,
+      "credit": 0.1,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.08,
+    "confidence": 0.8,
+    "summary": "A US Treasury SSBCI programme summary describing Vermont's three small business financing programmes - a $29.0M loan participation programme and $28.9M of equity/venture capital programmes totalling $57.9M - together with their administrators, size caps and eligible uses. Descriptive, not evaluative.",
+    "is_negative": true,
+    "notes": "Descriptive programme documentation, no risk asserted. Credit and growth set to a small POSITIVE 0.1 rather than 0.0 because the document is not silent on those axes - it describes credit and equity support being supplied - but $57.9M in one state is negligible in scale, so the tilt is near zero. A corrector who reads 0.0 as the safer reading on both axes would not be wrong; flagging it as the one judgement call here.",
+    "source_id": "treasury-latest",
+    "title": "Vermont \u2013 Capital Program Summary",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/d613f12f39c4c394"
+  },
+  {
+    "doc_id": "df919a2ebba77120",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "The Reserve Bank of Australia welcomed the Treasurer's appointment of Melinda Cilento to the Monetary Policy Board and thanked Ian Harper, whose term ends on 31 August, for his contributions. A courtesy media release with biographical praise and no monetary policy content.",
+    "is_negative": true,
+    "notes": "Nominated as a negative candidate by title and confirmed. The one reason a corrector might hesitate is that composition of a rate-setting board is not nothing to a rates desk, but this release says nothing about either member's policy leaning, so any policy dimension other than 0.0 would be imported from outside the text.",
+    "source_id": "rba-media-releases",
+    "title": "Appointment to the Monetary Policy Board",
+    "stratum": "negative_candidate",
+    "path": "data/documents/2026/08/18/df919a2ebba77120"
+  },
+  {
+    "doc_id": "dfd83f72dff1b48d",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": -0.1,
+      "policy": -0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "immediate",
+        "confidence": 0.5,
+        "evidence": "The company failed to put in place a system of periodic review of risk categorisation of accounts, with such periodicity being at least once in six months."
+      }
+    ],
+    "materiality": 0.15,
+    "confidence": 0.7,
+    "summary": "The Reserve Bank of India imposed a monetary penalty of Rs 2.70 lakh on Fusion Finance Limited for non-compliance with its Know Your Customer Directions, following a statutory inspection referenced to the company's financial position as on March 31, 2025. The sustained charge concerned absent periodic review of account risk categorisation.",
+    "is_negative": false,
+    "notes": "Genuine uncertainty here, flagged for the corrector. The penalty is de minimis in market terms and the document is routine enforcement, not a change of rule, so REGULATORY_TIGHTENING is an imperfect fit and I set confidence to 0.5 to say so. A corrector who holds that enforcement of an existing rule is not tightening should convert this to risks: [] with is_negative true; I kept the label because a named supervised entity with a sustained compliance finding is a real supervisory signal about that entity. Note also RBI's own disclaimer that the action does not pronounce on the validity of any transaction.",
+    "source_id": "rbi-press-releases",
+    "title": "RBI imposes monetary penalty on Fusion Finance Limited",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/14/dfd83f72dff1b48d"
+  },
+  {
+    "doc_id": "e109358696e80fdb",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.6,
+        "evidence": "With the goal of creating an internationally competitive UK market for captives, the PRA and the Financial Conduct Authority (FCA) (the regulators) have developed proposals for a tailored UK captive insurance regime."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.6,
+    "summary": "The PRA's monthly digest of July 2026 publications: policy statements on the Overseas Prudential Requirements Regime, fees and levies and Solvency UK reporting, plus consultations on ring-fencing continuity of provision, a tailored captive insurance regime and friendly society transfers.",
+    "is_negative": false,
+    "notes": "Mostly administrative roundup prose. One concrete easing survives: the proposed captive insurance regime, which the digest says includes 'proportionately lower capital and reporting requirements'. The chosen span names the regulators and the regime; the shorter bullet quoting the lower capital requirements would carry the easing more directly but reads as an unattributed fragment, so I took the attributed sentence. TWO OPEN DOUBTS. (1) A second candidate for the same code is the 7 July line 'The PRA is clarifying that it could release other systemically important institution (O-SII) buffers in the event of systemic stress.' - arguably the more macro-relevant easing, but it is a contingent clarification about a hypothetical stress rather than an actual loosening; the schema allows each code only once so I could not label both. (2) The sign convention for the policy axis under easing is genuinely underspecified: I read easing as a benign policy environment (+0.2), but a financial-stability reading would call lower capital requirements risk-adverse and score it negative. Please confirm the house convention.",
+    "source_id": "boe-pra-publications",
+    "title": "PRA Regulatory Digest \u2013 July 2026",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/e109358696e80fdb"
+  },
+  {
+    "doc_id": "e8d4e314c3c71b47",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.8,
+    "summary": "Bank of England Staff Working Paper No. 1,199 studies UK banks' outsourcing contracts with Cloud Service Providers. It finds CSP spending associated with lower operating costs and higher deposits, larger demand-side benefits for small and medium banks, and concludes cloud outsourcing has partly reduced technological barriers to competition in banking.",
+    "is_negative": true,
+    "notes": "Empirical staff research with a pro-competitive conclusion, not a risk warning. Two near misses were rejected. The paper's counterfactual reduction in capital requirements is a simulation, not a policy action, so REGULATORY_EASING would be reading a model result as a decision. Concentration in cloud providers is a live supervisory theme but this paper does not assert it as a risk, and importing it would be labelling the topic rather than the text.",
+    "source_id": "boe-publications",
+    "title": "Outsourcing and competition in the banking sector: the rise of Cloud Service Providers",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/e8d4e314c3c71b47"
+  },
+  {
+    "doc_id": "e8f7cb2840c6d715",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.1,
+      "policy": 0.3,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The proposal updates dollar-based thresholds and indexes them to economic growth going forward."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve Board requested comment on modernizing Regulation O, which governs credit extended to bank insiders and has not been comprehensively updated since 1979. The proposal raises and indexes dollar thresholds, narrows application to passive fund-held interests and simplifies the rule while retaining safeguards against preferential treatment.",
+    "is_negative": false,
+    "notes": "Clear easing. Credit dimension set slightly positive because the stated effect is to widen permitted insider lending headroom at community banks; a corrector who reads relaxed insider-lending limits as risk-adverse would flip that axis negative, and I would not argue hard against it. Same comment-stage horizon caveat as the mutual banking proposal in this batch.",
+    "source_id": "fed-press-all",
+    "title": "Federal Reserve Board requests comment on a proposal to modernize its rule governing the extension of credit to bank \"insiders\"\u2014bank executives, board members and major shareholders who could potentially influence a bank's lending decisions",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/e8f7cb2840c6d715"
+  },
+  {
+    "doc_id": "ea06e9928a673edf",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": -0.3,
+      "liquidity": -0.4,
+      "credit": -0.1,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "ASSET_BUBBLE",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "We argue that economic research on past technological revolutions points to a worrisome conclusion: a correction of current stock market valuations is likely."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "euro area and US stock markets have historically been very highly correlated, meaning that a US correction will not leave the euro area unaffected"
+      },
+      {
+        "risk_code": "LIQUIDITY_STRESS",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "A sharp correction can force funds to sell assets to meet redemptions"
+      }
+    ],
+    "materiality": 0.8,
+    "confidence": 0.85,
+    "summary": "An ECB Blog post argues AI-driven equity valuations resemble the dot-com bubble and that a correction is likely regardless of whether today's prices are rational. It quantifies euro area exposure to the Magnificent Seven, largely through funds and around 440 billion euro of household holdings, and warns of a redemption-driven fire-sale channel.",
+    "is_negative": false,
+    "notes": "The most material document in this batch. Three labels, all directly stated rather than inferred. Two further hazards were left unlabelled because no code fits cleanly: the post's warning that there is 'markedly less room to cut interest rates or use fiscal policy to cushion the fallout' is constrained policy space rather than POLICY_UNCERTAINTY, and its single conditional clause about effects on euro area hiring is too thin to support LABOUR_MARKET_STRESS. Horizons are all near_term because the post insists the exact timing is unknowable in advance; a corrector preferring structural for a valuation cycle would be reasonable. Credit at -0.1 rests only on the passing reference to financing conditions.",
+    "source_id": "ecb-blog",
+    "title": "The AI boom: rational enthusiasm or the next dot-com bubble?",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/ea06e9928a673edf"
+  },
+  {
+    "doc_id": "ef790d13880c21e9",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.1,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "As we move closer to October 2027, we will take an increasingly intrusive approach to our supervision."
+      }
+    ],
+    "materiality": 0.4,
+    "confidence": 0.7,
+    "summary": "An FCA blog on readiness for the UK's move to T+1 settlement on 11 October 2027. Most participants meet expectations, but some are considerably behind, buy-side readiness is a concern, and two-thirds of firms doubt their service providers are ready. The FCA will supervise more intrusively.",
+    "is_negative": false,
+    "notes": "The most substantive document in the batch, and the one where the closed taxonomy bites hardest. The genuinely material content is operational and settlement-infrastructure readiness - firms unlikely to be ready, settlement failure rates, third-party provider dependency - and NONE of the 18 codes covers operational or settlement risk. SUPPLY_CHAIN_DISRUPTION was considered and rejected: it is a real-economy code and 'settlement chain' is a different thing. POLICY_UNCERTAINTY was considered and rejected: the deadline and requirements are fixed and clearly stated; the uncertainty is about firm readiness, not policy. LIQUIDITY_STRESS was considered and rejected: the only funding comment in the document points the other way ('There was also a reduction in amounts required for clearing purposes.'). So only the explicit supervisory intensification is labelled, which under-represents the document - a human corrector should know that the omission is a taxonomy limit, not an oversight. growth +0.1 reflects the FCA's own framing of T+1 as efficiency-enhancing; policy -0.2 reflects tightening supervision.",
+    "source_id": "fca-news",
+    "title": "T+1 Settlement: are firms ready for 2027?",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/ef790d13880c21e9"
+  },
+  {
+    "doc_id": "fa1c38783764dd03",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.2,
+      "liquidity": 0.1,
+      "credit": 0.2,
+      "policy": 0.1,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.75,
+        "evidence": "We are well on target to implement all applicable Basel III guidelines with effect from April 1, 2027 on a calibrated glide path."
+      },
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "We have reduced regulatory burden on Boards, consolidated regulatory and supervisory instructions, streamlined forms of business, strengthened PRAVAAH, harmonised control and assurance functions, rationalised current-account and working-capital norms, delegated certain foreign exchange related approvals to ADs, etc."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.75,
+        "evidence": "AI-driven trading models, if too similar across institutions, can synchronise behaviour in stressed markets and amplify volatility rather than dampen it"
+      }
+    ],
+    "materiality": 0.5,
+    "confidence": 0.75,
+    "summary": "RBI Governor Sanjay Malhotra's FIBAC 2026 inaugural address urges Indian banks to adopt AI deliberately, citing credit-delivery economics, inclusion and fraud detection. He sets out seven risks, including model opacity, bias, vendor concentration and herding, and states RBI expectations on AI inventories, board governance, explainability, red-teaming and human oversight.",
+    "is_negative": false,
+    "notes": "This document genuinely carries both REGULATORY_TIGHTENING and REGULATORY_EASING and I labelled both rather than netting them: the Governor lists completed prudential measures and a Basel III implementation date in one paragraph and a burden-reduction programme in the next. Policy is set to +0.1 rather than 0.0 for exactly that reason; 0.0 would assert the document is silent on policy, which is false, so I recorded the small net-enabling tilt of a principles-based, proportionate stance instead. CONTAGION_RISK covers the third of his seven risks. The other six risks named in the speech (black box opacity, bias and exclusion, vendor dependence, data privacy, cyber and adversarial attack, erosion of human accountability) have no member in the closed taxonomy and are deliberately unlabelled.",
+    "source_id": "rbi-speeches",
+    "title": "Winning in the AI Era: The New Playbook for Indian Banks - Inaugural Address by Shri Sanjay Malhotra, Governor, Reserve Bank of India at the FIBAC 2026 Conference, Mumbai, August 11, 2026 -",
+    "stratum": "central_bank",
+    "path": "data/documents/2026/08/18/fa1c38783764dd03"
+  },
+  {
+    "doc_id": "feed6a6cbc4d4c7b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.55,
+        "evidence": "The statement underlines that financial entities should have robust governance and risk management frameworks in place to support the effective management and mitigation of cyber risks associated with frontier AI models."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.6,
+    "summary": "The EBA, EIOPA and ESMA published a joint statement calling for a cross-sectoral, risk-based and consistent supervisory approach to ICT risks from frontier AI models, setting governance and risk-management expectations for financial entities and updating on DORA oversight of critical ICT third-party providers.",
+    "is_negative": false,
+    "notes": "Two doubts. (1) The substance of the document is cyber and ICT third-party risk from frontier AI, which has no code in the closed 18 - so the only labellable content is the supervisory expectation-setting itself. (2) REGULATORY_TIGHTENING at only 0.55 confidence because this is a statement, i.e. soft supervisory expectation, not a binding rule change; the tightening reading rests on the expectations plus the reference to 'ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)'. A corrector who holds that a non-binding statement is not tightening should drop this label, in which case the document becomes a negative.",
+    "source_id": "esma-news",
+    "title": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector",
+    "stratum": "regulator",
+    "path": "data/documents/2026/08/18/feed6a6cbc4d4c7b"
+  }
+]

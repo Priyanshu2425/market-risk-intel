@@ -1,0 +1,401 @@
+[
+  {
+    "doc_id": "6a6b911f81d57aa0",
+    "dimensions": {
+      "inflation": -0.6,
+      "growth": -0.1,
+      "liquidity": -0.2,
+      "credit": 0.0,
+      "policy": -0.2,
+      "geopolitical": -0.5
+    },
+    "risks": [
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The resulting spike in the price of oil, shown in figure 1, and related products has lowered real incomes and triggered a worsening of financial conditions more broadly."
+      },
+      {
+        "risk_code": "SUPPLY_CHAIN_DISRUPTION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "Global supply chains for oil and other energy-intensive goods have come under stress."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "While oil prices have declined from the recent peak, considerable uncertainty remains in the region, which may still weigh on economic activity and inflation."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The quick succession of shocks raises the risk that inflation becomes entrenched and inflation expectations become unanchored."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "Of course, this energy shock also overlaps with the shock stemming from a significant change to trade policy."
+      },
+      {
+        "risk_code": "RATE_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "That said, in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.85,
+    "summary": "Fed Vice Chair Jefferson frames the Middle East energy shock and AI as the two shocks facing the FOMC. He warns of inflation becoming entrenched and expectations unanchoring, notes worsened financial conditions, and says he would reconsider the current 3-1/2 to 3-3/4 percent stance if inflation does not cool.",
+    "is_negative": false,
+    "notes": "RATE_SHOCK is the least certain label: Jefferson only says it 'could be appropriate to reconsider our current policy stance', a conditional hawkish hint rather than a signalled move; a corrector may prefer to drop it or downgrade severity to low. The speech's AI discussion is genuinely two-sided (upward or downward pressure on inflation, r* up or down) and I deliberately attached no risk code to it. LABOUR_MARKET_STRESS was considered and rejected: the speech says unemployment 'is near a level that most observers view as consistent with maximum employment'."
+  },
+  {
+    "doc_id": "72657df4b28fca04",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": -0.3,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.1,
+      "geopolitical": -0.7
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The economic outlook globally and for Switzerland remains subject to high uncertainty, above all because the situation in the Middle East is still fragile."
+      },
+      {
+        "risk_code": "SUPPLY_CHAIN_DISRUPTION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The closure of the Strait of Hormuz has had a significant impact on companies' purchase prices."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "This increase is due to imported inflation, which rose markedly owing to the significantly higher prices for oil products."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Furthermore, inflation is likely to remain elevated for the time being."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.55,
+        "evidence": "If necessary, the SNB has an increased willingness to intervene in the foreign exchange market."
+      }
+    ],
+    "materiality": 0.7,
+    "confidence": 0.8,
+    "summary": "SNB held its policy rate at 0% in June 2026. Global growth has weakened and inflation risen on the Middle East conflict and higher raw material prices; the Strait of Hormuz closure is lifting Swiss firms' purchase prices. Swiss inflation rose to 0.6%; GDP growth is projected around 1% for 2026.",
+    "is_negative": false,
+    "notes": "CURRENCY_PRESSURE is the weakest label here: 'increased willingness to intervene in the foreign exchange market' is close to standing SNB language, and the report elsewhere says the franc 'depreciated somewhat', which is not the direction the SNB usually worries about. A corrector may reasonably drop it. INFLATION_SURPRISE is scored medium rather than high because Swiss inflation is only 0.6%; the elevated-inflation claim is mainly about the global picture. SUPPLY_CHAIN_DISRUPTION and COMMODITY_SHOCK overlap on the same underlying energy shock but I kept both because the document gives each its own distinct sentence."
+  },
+  {
+    "doc_id": "7f2eb6aca5f7486b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "Bank of England weekly return for 5 August 2026: a balance-sheet table of sterling and foreign currency assets and liabilities, with the prior week's figures for comparison. No narrative, no assessment, no policy content.",
+    "is_negative": true,
+    "notes": "Pure statistical return with no prose at all. Reserves balances fell about GBP 4.4bn and short-term repo about GBP 5.4bn week on week, but the document makes no claim about that and I will not label a risk off my own arithmetic. All six dimensions are 0.0 deliberately: the document asserts nothing on any axis."
+  },
+  {
+    "doc_id": "85eb2ff365b608d1",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "The proposed amendments would also require banks to incorporate the Financial Crimes Enforcement Network's anti-money laundering priorities into their risk assessment processes."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.6,
+    "summary": "The Federal Reserve Board requested comment on a proposal to amend its anti-money laundering programme requirements for banks, aligning with proposals from four other agencies. Banks would allocate AML resources by risk and incorporate FinCEN priorities into risk assessments. Comments are due 60 days after Federal Register publication.",
+    "is_negative": false,
+    "notes": "Genuinely close call and my lowest-confidence document. The proposal cuts both ways: new obligations (FinCEN priorities in risk assessments) read as tightening, while 'the Federal Reserve would focus supervision and enforcement activities on significant failures to implement the program' reads as easing. It is also only a proposal for comment, not a final rule. A corrector who calls this administrative prose and marks it is_negative with risks: [] would not be wrong, and I would not argue hard against them. Per CONTEXT.md's ruling on the policy axis, the axis tracks monetary and fiscal stance only, so this prudential rulemaking is carried by REGULATORY_TIGHTENING alone and policy is 0.0."
+  },
+  {
+    "doc_id": "89fe5778ed6ba187",
+    "dimensions": {
+      "inflation": -0.4,
+      "growth": 0.2,
+      "liquidity": 0.3,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": -0.7
+    },
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "There are still important risks and uncertainties related to the war in the Middle East and US trade policy."
+      },
+      {
+        "risk_code": "COMMODITY_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Oil prices are still lower than their peak in April but the situation in the Middle East remains volatile."
+      },
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "CPI inflation rose further to 3.2% in May, mainly because of higher gasoline prices linked to the war in the Middle East."
+      },
+      {
+        "risk_code": "LABOUR_MARKET_STRESS",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Labour market conditions have remained soft, reflecting ongoing economic slack."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "Although the Canada-US-Mexico Agreement is now subject to annual reviews, more businesses report they are finding ways to navigate through the uncertainty."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "This differential has contributed to the depreciation of the Canadian dollar."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.9,
+    "summary": "The Bank of Canada held the overnight rate at 2.25%. Growth is picking up and inflation is projected to ease from 3.2% in May, but the war in the Middle East and US trade policy remain important risks. Labour market conditions stay soft with unemployment at 6.5%.",
+    "is_negative": false,
+    "notes": "POLICY_UNCERTAINTY uses the CUSMA annual-review sentence rather than the Middle East / US trade policy sentence, to keep it from duplicating the GEOPOLITICAL_ESCALATION evidence; the chosen sentence is partly reassuring in tone, which is why severity is medium and confidence only 0.7. DEMAND_CONTRACTION was considered and rejected: growth has resumed, consumer spending is solid, and the weakness is described as past tense. Growth dimension is only mildly positive because 2026 GDP growth is projected at 0.7% with slack still being absorbed."
+  },
+  {
+    "doc_id": "923f3fb6e1bcc06f",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": 0.2,
+      "liquidity": 0.4,
+      "credit": 0.2,
+      "policy": -0.1,
+      "geopolitical": -0.3
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "So, whatever, benign inflation that we were in is, obviously, going forward, is not there."
+      },
+      {
+        "risk_code": "RATE_SHOCK",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "And if there is any need to recalibrate policy rates because of that, then appropriate action will be taken."
+      },
+      {
+        "risk_code": "CURRENCY_PRESSURE",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.6,
+        "evidence": "And it will be our endeavour that the trajectory for Rupee remains orderly, and there is no disruptive movement or there is no expectation, you know, self-fulfilling expectations getting built into the exchange rate."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "Going forward, we really don't know as to how whether they'll be higher, they'll be lower."
+      }
+    ],
+    "materiality": 0.8,
+    "confidence": 0.75,
+    "summary": "RBI post-policy press conference, 5 August 2026. Governor Malhotra says the MPC is neither dovish nor hawkish, targets headline inflation over the medium term, and flags that benign inflation is behind them. FCNR(B) inflows around $40 billion have fortified the external position; US tariff outcomes remain unquantifiable.",
+    "is_negative": false,
+    "notes": "Speaker attribution is the main hazard in this document: it is a Q&A transcript in which journalists assert far more alarming things than the RBI officials do. Every span above is the Governor's own words. I deliberately did NOT label GEOPOLITICAL_ESCALATION even though West Asia comes up repeatedly, because the escalation claims belong to journalists (Lalatendu Mishra, Saurav Mukherjee, Soumyajit Saha) and the RBI speakers consistently answer with resilience; the geopolitical dimension is set to -0.3 to record the topic without a mis-sourced label. I also rejected BANKING_SECTOR_STRESS: Ekta Suri alleges window-dressing and bad-loan removal, but Malhotra says it is 'not a special concern for us' and DG Swaminathan says the banking and NBFC sector 'is quite resilient'. Labelling stress here would mean quoting the question as if it were the answer, which is exactly the failure this brief warns about. RATE_SHOCK is conditional ('if there is any need to recalibrate') and could reasonably be dropped."
+  },
+  {
+    "doc_id": "94826fcab8a05618",
+    "dimensions": {
+      "inflation": -0.5,
+      "growth": 0.5,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": -0.1,
+      "geopolitical": -0.4
+    },
+    "risks": [
+      {
+        "risk_code": "INFLATION_SURPRISE",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy."
+      },
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.8,
+        "evidence": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East."
+      }
+    ],
+    "materiality": 0.85,
+    "confidence": 0.9,
+    "summary": "The FOMC voted 12-0 to hold the federal funds rate target range at 3-1/2 to 3-3/4 percent and reaffirmed ample reserves. Activity is expanding solidly despite elevated uncertainty tied to the Middle East conflict; inflation remains above the 2 percent goal, partly reflecting energy supply shocks.",
+    "is_negative": false,
+    "notes": "The inflation sentence would equally support COMMODITY_SHOCK and SUPPLY_CHAIN_DISRUPTION ('supply shocks ... including energy'). I attached only INFLATION_SURPRISE rather than hang three codes off one clause; a corrector who wants COMMODITY_SHOCK added has a fair case and the same span verifies for it. Growth is +0.5 on 'expanding at a solid pace', strong productivity and capital investment, and job gains keeping pace."
+  },
+  {
+    "doc_id": "9a5d1fac570f48ff",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.2,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "immediate",
+        "confidence": 0.7,
+        "evidence": "It has been decided that the following advances extended in India will be excluded from calculation of Adjusted Net Bank Credit (ANBC)"
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.7,
+    "summary": "RBI amends the Priority Sector Lending Targets and Classification Directions so that advances against fresh FCNR(B) deposits of three to five years and NRE term deposits of three years or more, mobilised in the specified windows, are excluded from Adjusted Net Bank Credit. Effective immediately.",
+    "is_negative": false,
+    "notes": "Borderline between a real regulatory signal and administrative prose. It is a technical conforming amendment, but its substance is a genuine relaxation for banks: those deposits already carry CRR/SLR exemption and the matching advances now drop out of the PSL base. A corrector who marks this is_negative with risks: [] has a defensible position. I did NOT label CURRENCY_PRESSURE even though the whole FCNR(B)/NRE swap package is plainly aimed at attracting dollar inflows, because this document never says so - that would be inference, not evidence. Per CONTEXT.md's ruling on the policy axis, the prudential change is carried by REGULATORY_EASING alone and policy is 0.0; credit is 0.0 for the same reason, since the document makes no claim about credit conditions themselves. Liquidity is +0.2 for the CRR/SLR exemption and USD-Rupee swap facility the circular recites, which are monetary-liquidity facts rather than the rule change itself."
+  },
+  {
+    "doc_id": "b01d2e24e19e7c21",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.0,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.65,
+        "evidence": "The workshop examined how increased automation, speed, and reliance on shared technical dependencies may amplify operational risks and create common points of failure across firms."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.7,
+    "summary": "Minutes of the fourth Bank of England / FCA AI Consortium meeting. Four workshops reported on GenAI explainability, AI-accelerated contagion, concentration among AI providers, and AI edge cases. Members discussed frontier-model cyber implications, governance keeping pace with capability, and safe deployment of agentic tools.",
+    "is_negative": false,
+    "notes": "Close to a negative and treated as near-negative in scoring: materiality 0.3, all six dimensions 0.0. It announces no policy, no data and no market event, but it does carry an explicit, sourced financial-stability contagion analysis, so CONTAGION_RISK is labelled at moderate confidence. This is prospective analysis by a consultative body, not observed stress - severity medium and horizon structural reflect that. I rejected SUPPLY_CHAIN_DISRUPTION for the AI-provider concentration discussion (that code is about goods and inputs, and stretching it to third-party technology dependency would be inventing coverage) and LABOUR_MARKET_STRESS for the AI skills-gap discussion (a sectoral talent shortage is not macro labour stress)."
+  },
+  {
+    "doc_id": "c423ea6546ebf59b",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": -0.1,
+      "liquidity": -0.1,
+      "credit": 0.2,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "the FPC announced a meaningful package of reforms to strengthen the usability and releasability of regulatory buffers and adjust the leverage framework to address unintended consequences"
+      },
+      {
+        "risk_code": "LIQUIDITY_STRESS",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "In particular, hedge funds contribute significantly to market liquidity, but they are also active users of derivatives and repo financing, both of which can result in very high levels of leverage, which, if unwound abruptly, could be destabilising to markets."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.7,
+        "evidence": "And to assess whether shocks originating in non-bank finance could amplify stress or impair the provision of financing to the real economy."
+      }
+    ],
+    "materiality": 0.5,
+    "confidence": 0.75,
+    "summary": "Bank of England Executive Director Nathanael Benjamin argues the three functions of money should frame the reach of financial policy. He defends bank capital levels, notes the FPC's July 2026 buffer-usability and leverage reforms, and argues against entity-level regulation of hedge fund leverage in favour of activity-based measures for core markets.",
+    "is_negative": false,
+    "notes": "Mostly a conceptual framework speech; the three labels attach to its concrete passages. REGULATORY_EASING is a directional read the speaker would contest - he states explicitly that the package is 'not to trade off the overall resilience of the banking system' - but the announced reforms do increase buffer usability and relax leverage-framework frictions, so the code fits even if the intent is framed as neutral. Policy dimension is +0.3 on that easing plus his argument against extending bank-style regulation to non-banks. BANKING_SECTOR_STRESS was rejected: the speech says bank lending has increased and UK bank returns exceed their cost of capital. Policy is 0.0 under CONTEXT.md's ruling: the FPC buffer-usability and leverage reforms are prudential rulemaking, carried by REGULATORY_EASING, and this speech says nothing about monetary or fiscal stance. This document is close to the case that ruling was written for. Credit stays +0.2 on the observed claim that bank lending has increased, which is a credit-conditions fact and not the rule change."
+  },
+  {
+    "doc_id": "c4cc15e96080ff01",
+    "dimensions": {
+      "inflation": 0.0,
+      "growth": 0.0,
+      "liquidity": 0.3,
+      "credit": 0.0,
+      "policy": 0.0,
+      "geopolitical": 0.0
+    },
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The FXJSC semi-annual survey of 25 institutions found average daily UK FX turnover reached a record $4,609 billion in April 2026, up 20% on October 2025 and 14% year on year. Growth was broad based across instruments, with FX swaps up $332 billion and USD/EUR still the largest pair.",
+    "is_negative": true,
+    "notes": "A routine statistical release with no risk assertion in it; none of the 18 codes applies to record FX turnover, so risks is empty. Liquidity is scored +0.3 because deeper, growing turnover is the risk-favourable direction on that axis. One could argue a 20% half-on-half jump partly reflects hedging demand under stress, but the document offers no such interpretation and I did not supply one."
+  }
+]

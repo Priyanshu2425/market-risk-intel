@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Fetched documents and extracted markdown. Reproducible from the registry; never committed.
+data/

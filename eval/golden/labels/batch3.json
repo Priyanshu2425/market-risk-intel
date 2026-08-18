@@ -1,0 +1,195 @@
+[
+  {
+    "doc_id": "c65515efea12106a",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.12,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve, FDIC and OCC jointly described enhanced security procedures for reviewing highly sensitive bank information during examinations, including on-site review, and committed to notifying banks of any material data breach within 72 hours. Procedural supervisory housekeeping with no market-moving content.",
+    "is_negative": true,
+    "notes": "Deliberately empty. The only hazard discussed is cybersecurity/confidentiality of supervisory information, which has no member in the closed 18-code taxonomy. REGULATORY_TIGHTENING was considered and rejected: the enhanced procedures bind the agencies' own handling of data, not banks' regulatory obligations."
+  },
+  {
+    "doc_id": "c86a43cb997c9911",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.3, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The proposal would modernize the framework and increase flexibility for certain mutual banks to raise capital."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve Board requested comment on a proposal to modernize rules for mutual banking organizations, unchanged since 1993 and described as overly burdensome. It would increase flexibility to raise capital, clarify which instruments count as regulatory capital and reduce procedural burdens. Comments due 60 days after Federal Register publication.",
+    "is_negative": false,
+    "notes": "Easing is unambiguous in the text. Materiality kept low because the affected population is small: the document itself says more than 90 percent of these institutions hold less than $3 billion in total assets. Horizon is near_term rather than structural because this is a comment-stage proposal, not a final rule; a corrector who scores the eventual rule rather than the proposal would prefer structural."
+  },
+  {
+    "doc_id": "d2573e81c6e91aa3",
+    "dimensions": {"inflation": 0.0, "growth": 0.2, "liquidity": 0.2, "credit": -0.1, "policy": 0.5, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "medium",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "A broader range of qualifying banks can now use a simple leverage ratio to measure capital adequacy instead of the complex risk-based capital framework."
+      },
+      {
+        "risk_code": "CREDIT_DETERIORATION",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.55,
+        "evidence": "Additionally, though bank lending to this sector has grown rapidly in recent years, supervisory monitoring and Federal Reserve surveys show that banks have tightened lending standards for NBFIs based on concerns about underwriting and collateral quality."
+      }
+    ],
+    "materiality": 0.6,
+    "confidence": 0.8,
+    "summary": "Vice Chair for Supervision Bowman testified to the House Financial Services Committee that the banking system remains sound with strong capital and liquidity, while non-bank financial institutions capture a growing share of lending. She catalogued a broad deregulatory programme: community bank leverage ratio reform, capital framework modernization, CAMELS revision, MRA recalibration and Regulation O thresholds.",
+    "is_negative": false,
+    "notes": "REGULATORY_EASING is the dominant and confident label; the whole testimony is a deregulation and tailoring agenda. CREDIT_DETERIORATION is the genuine close call and is scored low severity / 0.55 confidence deliberately: the credit concern is about NBFI counterparties rather than bank asset quality, and Bowman explicitly hedges elsewhere that delinquencies 'remain within historical averages'. A corrector who reads this document as net credit-positive should drop that label; I judged the NBFI underwriting/collateral sentence too explicit to omit. Cyber and AI risk are discussed at length but have no code in the closed taxonomy, so they are unlabelled."
+  },
+  {
+    "doc_id": "dfd83f72dff1b48d",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": -0.1, "policy": -0.1, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "immediate",
+        "confidence": 0.5,
+        "evidence": "The company failed to put in place a system of periodic review of risk categorisation of accounts, with such periodicity being at least once in six months."
+      }
+    ],
+    "materiality": 0.15,
+    "confidence": 0.7,
+    "summary": "The Reserve Bank of India imposed a monetary penalty of Rs 2.70 lakh on Fusion Finance Limited for non-compliance with its Know Your Customer Directions, following a statutory inspection referenced to the company's financial position as on March 31, 2025. The sustained charge concerned absent periodic review of account risk categorisation.",
+    "is_negative": false,
+    "notes": "Genuine uncertainty here, flagged for the corrector. The penalty is de minimis in market terms and the document is routine enforcement, not a change of rule, so REGULATORY_TIGHTENING is an imperfect fit and I set confidence to 0.5 to say so. A corrector who holds that enforcement of an existing rule is not tightening should convert this to risks: [] with is_negative true; I kept the label because a named supervised entity with a sustained compliance finding is a real supervisory signal about that entity. Note also RBI's own disclaimer that the action does not pronounce on the validity of any transaction."
+  },
+  {
+    "doc_id": "e8d4e314c3c71b47",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.8,
+    "summary": "Bank of England Staff Working Paper No. 1,199 studies UK banks' outsourcing contracts with Cloud Service Providers. It finds CSP spending associated with lower operating costs and higher deposits, larger demand-side benefits for small and medium banks, and concludes cloud outsourcing has partly reduced technological barriers to competition in banking.",
+    "is_negative": true,
+    "notes": "Empirical staff research with a pro-competitive conclusion, not a risk warning. Two near misses were rejected. The paper's counterfactual reduction in capital requirements is a simulation, not a policy action, so REGULATORY_EASING would be reading a model result as a decision. Concentration in cloud providers is a live supervisory theme but this paper does not assert it as a risk, and importing it would be labelling the topic rather than the text."
+  },
+  {
+    "doc_id": "e8f7cb2840c6d715",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.1, "policy": 0.3, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "The proposal updates dollar-based thresholds and indexes them to economic growth going forward."
+      }
+    ],
+    "materiality": 0.25,
+    "confidence": 0.85,
+    "summary": "The Federal Reserve Board requested comment on modernizing Regulation O, which governs credit extended to bank insiders and has not been comprehensively updated since 1979. The proposal raises and indexes dollar thresholds, narrows application to passive fund-held interests and simplifies the rule while retaining safeguards against preferential treatment.",
+    "is_negative": false,
+    "notes": "Clear easing. Credit dimension set slightly positive because the stated effect is to widen permitted insider lending headroom at community banks; a corrector who reads relaxed insider-lending limits as risk-adverse would flip that axis negative, and I would not argue hard against it. Same comment-stage horizon caveat as the mutual banking proposal in this batch."
+  },
+  {
+    "doc_id": "ea06e9928a673edf",
+    "dimensions": {"inflation": 0.0, "growth": -0.3, "liquidity": -0.4, "credit": -0.1, "policy": -0.2, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "ASSET_BUBBLE",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.9,
+        "evidence": "We argue that economic research on past technological revolutions points to a worrisome conclusion: a correction of current stock market valuations is likely."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "euro area and US stock markets have historically been very highly correlated, meaning that a US correction will not leave the euro area unaffected"
+      },
+      {
+        "risk_code": "LIQUIDITY_STRESS",
+        "severity": "high",
+        "horizon": "near_term",
+        "confidence": 0.75,
+        "evidence": "A sharp correction can force funds to sell assets to meet redemptions"
+      }
+    ],
+    "materiality": 0.8,
+    "confidence": 0.85,
+    "summary": "An ECB Blog post argues AI-driven equity valuations resemble the dot-com bubble and that a correction is likely regardless of whether today's prices are rational. It quantifies euro area exposure to the Magnificent Seven, largely through funds and around 440 billion euro of household holdings, and warns of a redemption-driven fire-sale channel.",
+    "is_negative": false,
+    "notes": "The most material document in this batch. Three labels, all directly stated rather than inferred. Two further hazards were left unlabelled because no code fits cleanly: the post's warning that there is 'markedly less room to cut interest rates or use fiscal policy to cushion the fallout' is constrained policy space rather than POLICY_UNCERTAINTY, and its single conditional clause about effects on euro area hiring is too thin to support LABOUR_MARKET_STRESS. Horizons are all near_term because the post insists the exact timing is unknowable in advance; a corrector preferring structural for a valuation cycle would be reasonable. Credit at -0.1 rests only on the passing reference to financing conditions."
+  },
+  {
+    "doc_id": "fa1c38783764dd03",
+    "dimensions": {"inflation": 0.0, "growth": 0.2, "liquidity": 0.1, "credit": 0.2, "policy": 0.1, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.75,
+        "evidence": "We are well on target to implement all applicable Basel III guidelines with effect from April 1, 2027 on a calibrated glide path."
+      },
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "We have reduced regulatory burden on Boards, consolidated regulatory and supervisory instructions, streamlined forms of business, strengthened PRAVAAH, harmonised control and assurance functions, rationalised current-account and working-capital norms, delegated certain foreign exchange related approvals to ADs, etc."
+      },
+      {
+        "risk_code": "CONTAGION_RISK",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.75,
+        "evidence": "AI-driven trading models, if too similar across institutions, can synchronise behaviour in stressed markets and amplify volatility rather than dampen it"
+      }
+    ],
+    "materiality": 0.5,
+    "confidence": 0.75,
+    "summary": "RBI Governor Sanjay Malhotra's FIBAC 2026 inaugural address urges Indian banks to adopt AI deliberately, citing credit-delivery economics, inclusion and fraud detection. He sets out seven risks, including model opacity, bias, vendor concentration and herding, and states RBI expectations on AI inventories, board governance, explainability, red-teaming and human oversight.",
+    "is_negative": false,
+    "notes": "This document genuinely carries both REGULATORY_TIGHTENING and REGULATORY_EASING and I labelled both rather than netting them: the Governor lists completed prudential measures and a Basel III implementation date in one paragraph and a burden-reduction programme in the next. Policy is set to +0.1 rather than 0.0 for exactly that reason; 0.0 would assert the document is silent on policy, which is false, so I recorded the small net-enabling tilt of a principles-based, proportionate stance instead. CONTAGION_RISK covers the third of his seven risks. The other six risks named in the speech (black box opacity, bias and exclusion, vendor dependence, data privacy, cyber and adversarial attack, erosion of human accountability) have no member in the closed taxonomy and are deliberately unlabelled."
+  },
+  {
+    "doc_id": "002e699ad5693ecd",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.9,
+    "summary": "The Financial Stability Board announced that Ayman M. Al-Sayari, Governor of the Saudi Central Bank, has been appointed its Regional Engagement Chair for a two-year term starting 10 August 2026, advising the FSB Chair and Plenary on use of the Regional Consultative Groups. A personnel announcement with biographical background.",
+    "is_negative": true,
+    "notes": "Nominated as a negative candidate by title and confirmed as one on reading. Crypto-assets, stablecoins and cross-border payments appear only as a description of the FSB's existing workstreams, not as a claim about any hazard."
+  },
+  {
+    "doc_id": "df919a2ebba77120",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.9,
+    "summary": "The Reserve Bank of Australia welcomed the Treasurer's appointment of Melinda Cilento to the Monetary Policy Board and thanked Ian Harper, whose term ends on 31 August, for his contributions. A courtesy media release with biographical praise and no monetary policy content.",
+    "is_negative": true,
+    "notes": "Nominated as a negative candidate by title and confirmed. The one reason a corrector might hesitate is that composition of a rate-setting board is not nothing to a rates desk, but this release says nothing about either member's policy leaning, so any policy dimension other than 0.0 would be imported from outside the text."
+  },
+  {
+    "doc_id": "35de4589b119acc6",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.75,
+    "summary": "An FDIC notational vote record from July 31, 2026. The Board approved, without a meeting and with no votes against or abstentions, a Memorandum and Resolution for a Notice of Proposed Rulemaking on the Community Reinvestment Act and one on Extensions of Credit to Insiders of FDIC-supervised Institutions.",
+    "is_negative": true,
+    "notes": "The closest call among my negatives, flagged for the corrector. The document records approval of two proposed rulemakings, one of which is the FDIC counterpart of the Federal Reserve's Regulation O easing proposal also in this batch, so REGULATORY_EASING is tempting. I rejected it: this text is a vote tally and rule titles with no statement of direction, scope or effect, and no sentence in it could serve as an evidence span for easing or tightening without importing the content of a different document. Materiality is set above my other negatives to record that rulemaking is under way."
+  }
+]

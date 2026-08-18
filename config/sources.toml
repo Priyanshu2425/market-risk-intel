@@ -1,0 +1,527 @@
+# Tier 1 — central banks and regulators.
+#
+# Hand-curated, never discovered autonomously. Every row below was checked against the
+# live web on 2026-08-14 with:
+#
+#     python -m src.ingest.verify_sources config/sources.toml
+#
+# Last pass: 40 rows, 35 enabled, 33 verified. The two SEC rows fail only their ToS
+# check, because a day of verification passes left sec.gov rate-blocking this machine.
+#
+# `robots_ok` is a measured verdict, not an assumption, and the ToS link is checked to
+# resolve. The 15 publishers that failed verification are listed with their reasons in
+# docs/source-verification.md rather than left in here as dead rows.
+#
+# Rules enforced at load time (src/ingest/registry.py):
+#   robots_ok = false            =>  enabled = false
+#   central_bank / regulator     =>  trust_weight >= 0.90
+#
+# Paywalled sources are not "handled carefully" here — they are absent.
+
+# ── India ────────────────────────────────────────────────────────────────────
+
+[[source]]
+id = "rbi-press-releases"
+name = "Reserve Bank of India — Press Releases"
+url = "https://www.rbi.org.in/pressreleases_rss.xml"
+kind = "rss"
+category = "central_bank"
+region = ["IN"]
+cadence_minutes = 30
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.rbi.org.in/Scripts/Disclaimer.aspx"
+notes = "Highest-materiality Indian source. Liquidity, policy and regulatory action all land here."
+
+[[source]]
+id = "rbi-notifications"
+name = "Reserve Bank of India — Notifications"
+url = "https://www.rbi.org.in/notifications_rss.xml"
+kind = "rss"
+category = "central_bank"
+region = ["IN"]
+cadence_minutes = 60
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.rbi.org.in/Scripts/Disclaimer.aspx"
+notes = "Binding circulars to regulated entities — the operative half of RBI output."
+
+[[source]]
+id = "rbi-speeches"
+name = "Reserve Bank of India — Speeches"
+url = "https://www.rbi.org.in/Speeches_rss.xml"
+kind = "rss"
+category = "central_bank"
+region = ["IN"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.rbi.org.in/Scripts/Disclaimer.aspx"
+
+[[source]]
+id = "sebi-updates"
+name = "SEBI — Latest Updates"
+url = "https://www.sebi.gov.in/sebirss.xml"
+kind = "rss"
+category = "regulator"
+region = ["IN"]
+cadence_minutes = 60
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.sebi.gov.in/legal.html"
+
+# ── United States ────────────────────────────────────────────────────────────
+
+[[source]]
+id = "fed-press-all"
+name = "Federal Reserve Board — All Press Releases"
+url = "https://www.federalreserve.gov/feeds/press_all.xml"
+kind = "rss"
+category = "central_bank"
+region = ["US"]
+cadence_minutes = 30
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+
+[[source]]
+id = "fed-press-monetary"
+name = "Federal Reserve Board — Monetary Policy"
+url = "https://www.federalreserve.gov/feeds/press_monetary.xml"
+kind = "rss"
+category = "central_bank"
+region = ["US"]
+cadence_minutes = 30
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+notes = "FOMC statements. The single highest-materiality feed in the registry."
+
+[[source]]
+id = "fed-press-bcreg"
+name = "Federal Reserve Board — Banking Supervision"
+url = "https://www.federalreserve.gov/feeds/press_bcreg.xml"
+kind = "rss"
+category = "central_bank"
+region = ["US"]
+cadence_minutes = 60
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+
+[[source]]
+id = "fed-speeches"
+name = "Federal Reserve Board — Speeches"
+url = "https://www.federalreserve.gov/feeds/speeches.xml"
+kind = "rss"
+category = "central_bank"
+region = ["US"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+
+[[source]]
+id = "fed-testimony"
+name = "Federal Reserve Board — Testimony"
+url = "https://www.federalreserve.gov/feeds/testimony.xml"
+kind = "rss"
+category = "central_bank"
+region = ["US"]
+cadence_minutes = 360
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+
+[[source]]
+id = "fed-feds-notes"
+name = "Federal Reserve Board — FEDS Notes"
+url = "https://www.federalreserve.gov/feeds/feds_notes.xml"
+kind = "rss"
+category = "research"
+region = ["US"]
+cadence_minutes = 720
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.federalreserve.gov/website-linking-policies.htm"
+
+[[source]]
+id = "sec-press-releases"
+name = "SEC — Press Releases"
+url = "https://www.sec.gov/news/pressreleases.rss"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 60
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.sec.gov/privacy#security"
+notes = "SEC throttles hard and returns 403 'Request Rate Threshold Exceeded' across the whole host once tripped. Feed confirmed 200; the ToS link is the one unconfirmed cell in this file and needs a cold run. Needs the FR-102 per-domain token bucket, not just politeness."
+
+[[source]]
+id = "sec-edgar-8k"
+name = "SEC EDGAR — current 8-K filings"
+url = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&output=atom"
+kind = "rss"
+category = "filing"
+region = ["US"]
+cadence_minutes = 30
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.sec.gov/os/webmaster-faq#developers"
+notes = "Material-event filings. EDGAR requires a declared User-Agent carrying contact details."
+
+[[source]]
+id = "occ-news"
+name = "OCC — News Releases"
+url = "https://www.occ.gov/rss/occ_news.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 180
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.occ.gov/about/policies/index-policies.html"
+
+[[source]]
+id = "occ-bulletins"
+name = "OCC — Bulletins"
+url = "https://www.occ.gov/rss/occ_bulletins.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 360
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.occ.gov/about/policies/index-policies.html"
+
+[[source]]
+id = "occ-speeches"
+name = "OCC — Speeches"
+url = "https://www.occ.gov/rss/occ-speeches.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 720
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.occ.gov/about/policies/index-policies.html"
+
+[[source]]
+id = "occ-testimony"
+name = "OCC — Congressional Testimony"
+url = "https://www.occ.gov/rss/occ-congressional-testimony.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 1440
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.occ.gov/about/policies/index-policies.html"
+
+[[source]]
+id = "fdic-latest"
+name = "FDIC — Latest content"
+url = "https://www.fdic.gov/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.fdic.gov/policies"
+notes = "Site-wide feed, not press-release-specific — FDIC publishes no press-only feed. Bank failures land here mixed with routine notices, so materiality does real work."
+
+[[source]]
+id = "treasury-latest"
+name = "US Treasury — Latest content"
+url = "https://home.treasury.gov/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://home.treasury.gov/footer/privacy-act"
+notes = "Site-wide feed; no press-release-only feed exists. Noisy by construction."
+
+[[source]]
+id = "finra-latest"
+name = "FINRA — Latest content"
+url = "https://www.finra.org/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["US"]
+cadence_minutes = 360
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.finra.org/legal"
+notes = "Site-wide feed; FINRA's news-centre feed 404s."
+
+# ── Europe and the UK ────────────────────────────────────────────────────────
+
+[[source]]
+id = "ecb-press"
+name = "European Central Bank — Press Releases"
+url = "https://www.ecb.europa.eu/rss/press.html"
+kind = "rss"
+category = "central_bank"
+region = ["EU"]
+cadence_minutes = 30
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
+
+[[source]]
+id = "ecb-publications"
+name = "European Central Bank — Publications"
+url = "https://www.ecb.europa.eu/rss/pub.html"
+kind = "rss"
+category = "central_bank"
+region = ["EU"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
+
+[[source]]
+id = "ecb-blog"
+name = "European Central Bank — The ECB Blog"
+url = "https://www.ecb.europa.eu/rss/blog.html"
+kind = "rss"
+category = "central_bank"
+region = ["EU"]
+cadence_minutes = 720
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
+
+[[source]]
+id = "boe-news"
+name = "Bank of England — News"
+url = "https://www.bankofengland.co.uk/rss/news"
+kind = "rss"
+category = "central_bank"
+region = ["UK"]
+cadence_minutes = 60
+trust_weight = 1.0
+robots_ok = true
+tos_url = "https://www.bankofengland.co.uk/legal"
+
+[[source]]
+id = "boe-publications"
+name = "Bank of England — Publications"
+url = "https://www.bankofengland.co.uk/rss/publications"
+kind = "rss"
+category = "central_bank"
+region = ["UK"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.bankofengland.co.uk/legal"
+
+[[source]]
+id = "boe-speeches"
+name = "Bank of England — Speeches"
+url = "https://www.bankofengland.co.uk/rss/speeches"
+kind = "rss"
+category = "central_bank"
+region = ["UK"]
+cadence_minutes = 360
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.bankofengland.co.uk/legal"
+
+[[source]]
+id = "boe-pra-publications"
+name = "Bank of England — Prudential Regulation Publications"
+url = "https://www.bankofengland.co.uk/rss/prudential-regulation-publications"
+kind = "rss"
+category = "regulator"
+region = ["UK"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.bankofengland.co.uk/legal"
+
+[[source]]
+id = "fca-news"
+name = "Financial Conduct Authority — News"
+url = "https://www.fca.org.uk/news/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["UK"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.fca.org.uk/legal"
+
+[[source]]
+id = "esma-news"
+name = "ESMA — News and Press"
+url = "https://www.esma.europa.eu/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["EU"]
+cadence_minutes = 360
+trust_weight = 0.90
+robots_ok = true
+tos_url = "https://www.esma.europa.eu/legal-notice"
+
+[[source]]
+id = "esrb-press"
+name = "European Systemic Risk Board — Press"
+url = "https://www.esrb.europa.eu/rss/press.xml"
+kind = "rss"
+category = "regulator"
+region = ["EU"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.esrb.europa.eu/services/disclaimer/html/index.en.html"
+
+[[source]]
+id = "esrb-publications"
+name = "European Systemic Risk Board — Publications"
+url = "https://www.esrb.europa.eu/rss/pub.rss"
+kind = "rss"
+category = "regulator"
+region = ["EU"]
+cadence_minutes = 1440
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.esrb.europa.eu/services/disclaimer/html/index.en.html"
+
+[[source]]
+id = "snb-press-releases"
+name = "Swiss National Bank — Press Releases"
+url = "https://www.snb.ch/public/rss/en/pressrel"
+kind = "rss"
+category = "central_bank"
+region = ["EU"]
+cadence_minutes = 360
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.snb.ch/en/srv/disclaimer_copyright"
+
+[[source]]
+id = "snb-monetary-policy"
+name = "Swiss National Bank — Monetary Policy"
+url = "https://www.snb.ch/public/rss/en/mopo"
+kind = "rss"
+category = "central_bank"
+region = ["EU"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.snb.ch/en/srv/disclaimer_copyright"
+
+[[source]]
+id = "eba-news"
+name = "European Banking Authority — News"
+url = "https://www.eba.europa.eu/rss.xml"
+kind = "rss"
+category = "regulator"
+region = ["EU"]
+cadence_minutes = 360
+trust_weight = 0.90
+robots_ok = false
+enabled = false
+tos_url = "https://www.eba.europa.eu/legal-notice"
+notes = "Kept as a disabled row on purpose: EBA's robots.txt disallows this path for our agent. Deleting it invites someone to re-add it next quarter; the row records that the answer was already checked and is no."
+
+# ── Asia-Pacific ─────────────────────────────────────────────────────────────
+
+[[source]]
+id = "rba-media-releases"
+name = "Reserve Bank of Australia — Media Releases"
+url = "https://www.rba.gov.au/rss/rss-cb-media-releases.xml"
+kind = "rss"
+category = "central_bank"
+region = ["AU"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.rba.gov.au/copyright/"
+
+[[source]]
+id = "boc-press"
+name = "Bank of Canada — Press Releases"
+url = "https://www.bankofcanada.ca/content_type/press-releases/feed/"
+kind = "rss"
+category = "central_bank"
+region = ["CA"]
+cadence_minutes = 180
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.bankofcanada.ca/terms/"
+
+# ── Global bodies ────────────────────────────────────────────────────────────
+
+[[source]]
+id = "bis-press-releases"
+name = "Bank for International Settlements — Press Releases"
+url = "https://www.bis.org/doclist/all_pressrels.rss"
+kind = "rss"
+category = "central_bank"
+region = ["GLOBAL"]
+cadence_minutes = 180
+trust_weight = 1.0
+robots_ok = false
+enabled = false
+tos_url = "https://www.bis.org/terms_conditions.htm"
+notes = "Disabled: BIS robots.txt carries a Disallow rule for /doclist/, which is where BIS publishes every one of its advertised RSS feeds. The feed returns 200 and we do not fetch it. A listing-page reader over /press/ would be compliant and is the route back in."
+
+[[source]]
+id = "bis-cb-speeches"
+name = "Bank for International Settlements — Central Bankers' Speeches"
+url = "https://www.bis.org/doclist/cbspeeches.rss"
+kind = "rss"
+category = "central_bank"
+region = ["GLOBAL"]
+cadence_minutes = 360
+trust_weight = 0.95
+robots_ok = false
+enabled = false
+tos_url = "https://www.bis.org/terms_conditions.htm"
+notes = "Disabled with the rest of BIS /doclist/. This was the widest-coverage feed in the registry — losing it is the real cost of honouring robots.txt, and it is recorded rather than quietly worked around."
+
+[[source]]
+id = "bis-research-hub"
+name = "Bank for International Settlements — Central Bank Research Hub"
+url = "https://www.bis.org/doclist/reshub_papers.rss"
+kind = "rss"
+category = "research"
+region = ["GLOBAL"]
+cadence_minutes = 1440
+trust_weight = 0.90
+robots_ok = false
+enabled = false
+tos_url = "https://www.bis.org/terms_conditions.htm"
+notes = "Disabled with the rest of BIS /doclist/."
+
+[[source]]
+id = "bis-fsi-publications"
+name = "Bank for International Settlements — FSI Publications"
+url = "https://www.bis.org/doclist/bis_fsi_publs.rss"
+kind = "rss"
+category = "research"
+region = ["GLOBAL"]
+cadence_minutes = 1440
+trust_weight = 0.90
+robots_ok = false
+enabled = false
+tos_url = "https://www.bis.org/terms_conditions.htm"
+notes = "Disabled with the rest of BIS /doclist/."
+
+[[source]]
+id = "fsb-news"
+name = "Financial Stability Board — News"
+url = "https://www.fsb.org/feed/"
+kind = "rss"
+category = "regulator"
+region = ["GLOBAL"]
+cadence_minutes = 720
+trust_weight = 0.95
+robots_ok = true
+tos_url = "https://www.fsb.org/terms_conditions/"

@@ -1,0 +1,90 @@
+[
+  {
+    "doc_id": "c65515efea12106a",
+    "path": "data/documents/2026/08/18/c65515efea12106a",
+    "stratum": "central_bank",
+    "source_id": "fed-press-bcreg",
+    "title": "Agencies issue joint statement on handling of highly sensitive information during bank examinations",
+    "words": 199
+  },
+  {
+    "doc_id": "c86a43cb997c9911",
+    "path": "data/documents/2026/08/18/c86a43cb997c9911",
+    "stratum": "central_bank",
+    "source_id": "fed-press-all",
+    "title": "Federal Reserve Board requests comment on a proposal to modernize rules for mutual banking organizations",
+    "words": 254
+  },
+  {
+    "doc_id": "d2573e81c6e91aa3",
+    "path": "data/documents/2026/08/18/d2573e81c6e91aa3",
+    "stratum": "central_bank",
+    "source_id": "fed-testimony",
+    "title": "Bowman, Supervision and Regulation",
+    "words": 1889
+  },
+  {
+    "doc_id": "dfd83f72dff1b48d",
+    "path": "data/documents/2026/08/14/dfd83f72dff1b48d",
+    "stratum": "central_bank",
+    "source_id": "rbi-press-releases",
+    "title": "RBI imposes monetary penalty on Fusion Finance Limited",
+    "words": 269
+  },
+  {
+    "doc_id": "e8d4e314c3c71b47",
+    "path": "data/documents/2026/08/18/e8d4e314c3c71b47",
+    "stratum": "central_bank",
+    "source_id": "boe-publications",
+    "title": "Outsourcing and competition in the banking sector: the rise of Cloud Service Providers",
+    "words": 241
+  },
+  {
+    "doc_id": "e8f7cb2840c6d715",
+    "path": "data/documents/2026/08/18/e8f7cb2840c6d715",
+    "stratum": "central_bank",
+    "source_id": "fed-press-all",
+    "title": "Federal Reserve Board requests comment on a proposal to modernize its rule governing the extension of credit to bank \"insiders\"\u2014bank executives, board members and major shareholders who could potentially influence a bank's lending decisions",
+    "words": 286
+  },
+  {
+    "doc_id": "ea06e9928a673edf",
+    "path": "data/documents/2026/08/18/ea06e9928a673edf",
+    "stratum": "central_bank",
+    "source_id": "ecb-blog",
+    "title": "The AI boom: rational enthusiasm or the next dot-com bubble?",
+    "words": 1631
+  },
+  {
+    "doc_id": "fa1c38783764dd03",
+    "path": "data/documents/2026/08/18/fa1c38783764dd03",
+    "stratum": "central_bank",
+    "source_id": "rbi-speeches",
+    "title": "Winning in the AI Era: The New Playbook for Indian Banks - Inaugural Address by Shri Sanjay Malhotra, Governor, Reserve Bank of India at the FIBAC 2026 Conference, Mumbai, August 11, 2026 -",
+    "words": 2372
+  },
+  {
+    "doc_id": "002e699ad5693ecd",
+    "path": "data/documents/2026/08/18/002e699ad5693ecd",
+    "stratum": "negative_candidate",
+    "source_id": "fsb-news",
+    "title": "Ayman M. Al-Sayari appointed FSB\u2019s Regional Engagement Chair",
+    "words": 199
+  },
+  {
+    "doc_id": "df919a2ebba77120",
+    "path": "data/documents/2026/08/18/df919a2ebba77120",
+    "stratum": "negative_candidate",
+    "source_id": "rba-media-releases",
+    "title": "Appointment to the Monetary Policy Board",
+    "words": 142
+  },
+  {
+    "doc_id": "35de4589b119acc6",
+    "path": "data/documents/2026/08/18/35de4589b119acc6",
+    "stratum": "regulator",
+    "source_id": "fdic-latest",
+    "title": "July 31, 2026 \u2013 Notational Vote",
+    "words": 204
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "doc_id": "4af3271a80d211ac",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": -0.2, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_TIGHTENING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.7,
+        "evidence": "From this date, market participants will be required to submit weekly position reports in accordance with the updated requirements, technical specifications and validation rules introduced by XML schema version v2.0."
+      }
+    ],
+    "materiality": 0.2,
+    "confidence": 0.85,
+    "summary": "ESMA confirms the new weekly commodity derivatives position reporting framework goes live on 3 September 2026, with market participants required to report under updated technical specifications and XML schema v2.0 after an earlier postponement.",
+    "is_negative": false,
+    "notes": "Close call. This is the go-live confirmation of an already-announced framework, so it is operational compliance news rather than a market event; materiality is deliberately low. I labelled REGULATORY_TIGHTENING because a new mandatory reporting obligation with a hard date is genuinely a tightening of the reporting perimeter, but a corrector who reads implementation-date confirmations as administrative should feel free to drop this to risks: [] / is_negative true. Horizon near_term (go-live is roughly two weeks after the observed date); immediate is arguable."
+  },
+  {
+    "doc_id": "5a0d604dbdfb38d7",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.2, "credit": -0.1, "policy": 0.3, "geopolitical": 0.0},
+    "risks": [
+      {
+        "risk_code": "REGULATORY_EASING",
+        "severity": "low",
+        "horizon": "near_term",
+        "confidence": 0.85,
+        "evidence": "With the proposed amendments, counterparties would no longer be required to exchange initial margin for either new or existing contracts if they are below the threshold."
+      }
+    ],
+    "materiality": 0.35,
+    "confidence": 0.85,
+    "summary": "The ESAs published a final report and draft RTS simplifying EMIR bilateral margin requirements, so counterparties below the EUR 8 billion initial margin threshold would stop exchanging initial margin on both new and legacy uncleared OTC derivative contracts. Awaiting Commission endorsement.",
+    "notes": "Severity is awkward for an easing code: severity is defined as how bad the risk is in the world, and this is relief rather than harm, so I used low. Horizon near_term reflects that this is a draft RTS still needing Commission adoption and Parliament/Council scrutiny; a corrector who scores by the durability of the change rather than by when it lands could reasonably say structural. The credit dimension of -0.1 is my inference (less initial margin means more uncollateralised counterparty exposure); the document itself does not say that, so it is the one dimension I would not defend hard.",
+    "is_negative": false
+  },
+  {
+    "doc_id": "6d8ec91216e231a1",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.1, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "A Treasury SSBCI FAQ confirming that foreign-origin private capital, including foreign sovereign wealth fund investment, can count as private financing under SSBCI rules, subject to all other SSBCI requirements and any CFIUS filing obligations that may be triggered.",
+    "is_negative": true,
+    "notes": "Administrative programme guidance. The CFIUS and sovereign-wealth-fund content looks geopolitical at a glance but is a restatement of existing filing law, not a new restriction or a new risk, so I did not reach for GEOPOLITICAL_ESCALATION or REGULATORY_TIGHTENING. Policy is +0.1 for the explicitly open-investment stance the document quotes; every other axis is genuinely silent."
+  },
+  {
+    "doc_id": "773084bf36ee6077",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.95,
+    "summary": "The FCA announced Sabina Saini and Darine Obeid as financial services attaches for India and the UAE, expanding its overseas network alongside Washington DC, Brussels and Singapore, with biographies of both appointees.",
+    "is_negative": true,
+    "notes": "A staff appointment announcement, which is the canonical negative in CONTEXT.md: trustworthy source, no market relevance. High confidence, near-zero materiality. No doubt on this one."
+  },
+  {
+    "doc_id": "777d6493e5696512",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.05,
+    "confidence": 0.85,
+    "summary": "FINRA interpretive FAQs on the Rule 3220 gift limit and the non-cash compensation rules, covering disaster-relief donations to institutional customer employees, food and beverage at virtual entertainment events, and gift aggregation by third-party distributors.",
+    "is_negative": true,
+    "notes": "All three FAQ answers are permissive readings of existing rules, so a case exists for REGULATORY_EASING at low severity. I did not label it: these are USD 100-per-year gift-limit interpretations with no plausible market consequence, and labelling them would be exactly the manufactured label the brief warns against. Flagging it so a corrector can add it if the golden set wants conduct-rule interpretations captured. Dimensions left at 0.0 throughout because a gift-limit FAQ carries no macro policy sentiment."
+  },
+  {
+    "doc_id": "7d039bc9a7bb6b50",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": -0.2, "geopolitical": -0.4},
+    "risks": [
+      {
+        "risk_code": "GEOPOLITICAL_ESCALATION",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.5,
+        "evidence": "The obituary of multilateralism that you often read about highlights withdrawals from international organizations or agreements, strains in the rules-based system of trade, and the breakdown of security arrangements that were long presumed to be robust."
+      },
+      {
+        "risk_code": "POLICY_UNCERTAINTY",
+        "severity": "medium",
+        "horizon": "structural",
+        "confidence": 0.55,
+        "evidence": "If rules diverge too widely, risk migrates to the path of least resistance."
+      }
+    ],
+    "materiality": 0.3,
+    "confidence": 0.6,
+    "summary": "The FSB Secretary General argues multilateralism remains alive in financial regulation despite a shifted consensus, warns that divergent rules push risk toward the weakest link, and offers five practical rules for keeping international cooperation working.",
+    "is_negative": false,
+    "notes": "The document I am least settled on. The speech's own thrust is reassuring: the speaker explicitly says the FSB is open for business and that what happened is a change in consensus, not a collapse of cooperation. Against that, it names real geopolitical deterioration and a real mechanism by which regulatory divergence builds vulnerabilities, and the speaker endorses those developments as real and consequential in the sentence immediately after my GEOPOLITICAL_ESCALATION span. Two caveats a corrector should weigh. (1) That span, read alone, is the speaker characterising the 'obituary' others write rather than asserting it himself; I chose it because it is the only sentence that names the developments, and the endorsement follows it, but a stricter reading of speaker fidelity would drop the label. (2) The POLICY_UNCERTAINTY span is conditional ('If rules diverge too widely'), a general mechanism rather than a claim that divergence has occurred. Both confidences are set low to reflect this. risks: [] with materiality around 0.2 is a defensible alternative for the whole document, since it is a speech rather than an event."
+  },
+  {
+    "doc_id": "8d951f4d72900ce5",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.1, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.1,
+    "confidence": 0.85,
+    "summary": "The PRA will hold a hybrid industry roundtable on 17 September 2026 on CP11/26, its consultation on a tailored regime for single-parent captive insurers, and sets out who should attend and how to register before the 14 October 2026 consultation close.",
+    "is_negative": true,
+    "notes": "Event logistics, so I treated it as a negative. The underlying CP11/26 proposal, a proportionate regime with tailored capital, reporting, authorisation and supervisory requirements for captives, would arguably be REGULATORY_EASING, and the document does describe it verbatim in one sentence. I did not label it because the document announces a meeting about the consultation rather than any policy decision. If the golden set wants the consultation's substance captured wherever it is mentioned, this becomes REGULATORY_EASING, low severity, near_term. Policy is +0.1 for the proportionate direction."
+  },
+  {
+    "doc_id": "a49e691fa76525a5",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.25,
+    "confidence": 0.5,
+    "summary": "The FDIC Board met in open session and approved three notices of proposed rulemaking, on resolution submissions for covered insured depository institutions, on assessment thresholds and rate schedules, and on disclosure of information, each carried unanimously by Chairman Hill and Directors Gould and Vought.",
+    "is_negative": true,
+    "notes": "The genuinely frustrating one. The underlying subject matter, bank resolution planning and deposit insurance assessments, is material, but the extracted text contains only rulemaking titles, a pointer to materials held elsewhere, and a vote table. Nothing in it establishes direction: 'Resolution Submissions Required' reads as tightening from the title alone, but a proposal can equally narrow the population that must submit, and the assessments proposal could cut either way. Labelling REGULATORY_TIGHTENING here would be inferring policy direction from a heading, so I left risks empty. Materiality is set at 0.25 rather than near zero because the subject matter is real even though the text is thin, which is why my own confidence is only 0.5. If a corrector has the linked materials, this document probably deserves a label that this extraction cannot support."
+  },
+  {
+    "doc_id": "a62e0e955f91d1ae",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.12,
+    "confidence": 0.85,
+    "summary": "The PRA finalises its April 2026 low impact amendments consultation, clarifying proportional consolidation of participations by voting rights, aligning the countercyclical buffer technical standard with the Basel 3.1 and CRR restatement rulebook, and making minor uncontested corrections to netting set, operational incident and credit risk rules.",
+    "is_negative": true,
+    "notes": "Long but self-described low impact: technical corrections, cross-reference fixes and clarifications, with one consultation response received and no substantive policy change. The document repeatedly states the corrections do not change the PRA's policy. Length is not materiality, so this is a negative despite being nearly 2,000 words. The proportional consolidation clarification is the only item with any prudential bite, and it is a clarification of scope rather than a new requirement, so I did not label REGULATORY_TIGHTENING."
+  },
+  {
+    "doc_id": "aa60f2a473f52def",
+    "dimensions": {"inflation": 0.0, "growth": 0.0, "liquidity": 0.0, "credit": 0.0, "policy": 0.0, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.02,
+    "confidence": 0.9,
+    "summary": "An FDIC closed Board meeting page whose extracted content is almost entirely site boilerplate: a government site notice, a contact for further information about the meeting, PDF reader help, and the FDIC's standard about-us paragraph.",
+    "is_negative": true,
+    "notes": "Extraction quality note for the corrector: this document contains no meeting substance at all. The only meeting-specific line is the contact address for further information. My high confidence is confidence that the extracted text says nothing, not confidence about what the closed meeting covered. If the source page did carry an agenda, the extractor lost it, and this document is arguably unfit for the golden set rather than a true negative."
+  },
+  {
+    "doc_id": "b2bd4e725cabebe4",
+    "dimensions": {"inflation": 0.0, "growth": -0.1, "liquidity": 0.0, "credit": 0.0, "policy": -0.1, "geopolitical": 0.0},
+    "risks": [],
+    "materiality": 0.15,
+    "confidence": 0.8,
+    "summary": "A Treasury SSBCI FAQ on programme duration: the TA Grant Program and SBOP run to the end of grantees' periods of performance, all undisbursed SSBCI funding is rescinded on 30 September 2030, extension requests beyond the five-year and three-year caps will be denied, and no further tranches are disbursed during approved extensions.",
+    "is_negative": true,
+    "notes": "This one has more content than the other Treasury FAQ: a statutory rescission of undisbursed funding, a hard cut-off for disbursement requests, and a stated intent to deny extensions. That is a real fiscal wind-down, and I considered whether it belongs under any of the 18 codes. None fits. It is not credit deterioration, not a default event, and not policy uncertainty (the FAQ removes uncertainty rather than creating it). Rather than force it into the nearest code I left risks empty, which is the closed-taxonomy rule working as intended. The small negative growth and policy scores record the restrictive direction without inventing a code. Flagging in case the golden set would prefer DEMAND_CONTRACTION here; I think that would be a stretch for a small-business technical assistance grant programme with a 2030 horizon."
+  }
+]
